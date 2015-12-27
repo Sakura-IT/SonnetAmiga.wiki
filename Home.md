@@ -1,3 +1,5 @@
 # SonnetAmiga documentation
 
 * [[Compatible software|compatible-software]]
+
+* [[Powering the Sonnet Crescendo 7200|sonnet-crescendo-7200-power-supply]]
