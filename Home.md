@@ -1,3 +1,3 @@
 # SonnetAmiga documentation
 
-* [Compatible software]
+* [[Compatible software|compatible-software]]
