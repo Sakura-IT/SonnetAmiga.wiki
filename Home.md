@@ -1,0 +1,3 @@
+# SonnetAmiga documentation
+
+* [Compatible software]
