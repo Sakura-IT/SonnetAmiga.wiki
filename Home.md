@@ -3,3 +3,5 @@
 * [[Compatible software|compatible-software]]
 
 * [[Powering the Sonnet Crescendo 7200|sonnet-crescendo-7200-power-supply]]
+
+* [[Building SonnetAmiga project from source|building-sonnetamiga]]
