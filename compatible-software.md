@@ -62,5 +62,6 @@
 * OglBench
 * UnRARWOS
 * WarpSNES
-* MAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
+* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
 * Heretic
+* Ifusion
