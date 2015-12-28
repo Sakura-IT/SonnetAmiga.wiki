@@ -27,11 +27,13 @@
 * WipeOut2097 Demo
 
 ## Partly working
-* ADoomPPC (Doom I & II WADs).- Gurus with a memory corrupt at exit (so fully playable)
+* ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
 * WarpSCUMM - Says no powerpc cpu found. Could be WarpSDL issue
 * WarpSDL - See WarpScumm
 * Scout - Actually not WarpOS. Sees the type (750) but not the speed.
-* RippleWOS (Does not quit with CTRL-C)
+* RippleWOS - Does not quit with CTRL-C
+* FroggerNG - VLayer for Voodoo not working (Should it?)
+* StormMesa - 3D acceleration not working. CPU driver works
 
 ## Not working (yet)
 * ADecentPPC
@@ -39,10 +41,8 @@
 * Payback PPC - Uses still unsupported CHIP mem stores/reads
 
 ## Not yet tested but going to:
-* StormMesa
 * Warp3D_CPU_PPC (early version of Wazp3D, latter not available for WarpOS)
 * Ffmpeg
-* FroggerNG
 
 ## Some more interesting programs:
 * vbcc
