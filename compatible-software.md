@@ -32,7 +32,7 @@
 * WarpSDL - See WarpScumm
 * Scout - Actually not WarpOS. Sees the type (750) but not the speed.
 * RippleWOS - Does not quit with CTRL-C
-* FroggerNG - VLayer for Voodoo not working (Should it?)
+* FroggerNG - VLayer for Voodoo not working (Should it?{VLayer appears to be for CGX only, requires CGXVideo.library P96 should emulate this, Vlayer and P96 display video but are very slow})
 * StormMesa - 3D acceleration not working. CPU driver works
 
 ## Not working (yet)
