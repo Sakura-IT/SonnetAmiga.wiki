@@ -25,6 +25,7 @@
 * Earth2140 Demo
 * Warp3D-PPC
 * WipeOut2097 Demo
+* GlQuake Blitz 2014 version (-ahi option)
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
@@ -32,7 +33,7 @@
 * WarpSDL - See WarpScumm
 * Scout - Actually not WarpOS. Sees the type (750) but not the speed.
 * RippleWOS - Does not quit with CTRL-C
-* FroggerNG - VLayer for Voodoo not working (Should it?{VLayer appears to be for CGX only, requires CGXVideo.library P96 should emulate this, Vlayer and P96 display video but are very slow})
+* FroggerNG - Is slow when Audio is on.
 * StormMesa - 3D acceleration not working. CPU driver works
 
 ## Not working (yet)
