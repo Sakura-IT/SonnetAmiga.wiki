@@ -37,7 +37,7 @@
 * StormMesa - 3D acceleration not working. CPU driver works
 
 ## Not working (yet)
-* ADecentPPC
+* ADecentPPC (060 version also does not work on development machine)
 * WarpDT
 * Payback PPC - Uses still unsupported CHIP mem stores/reads
 
