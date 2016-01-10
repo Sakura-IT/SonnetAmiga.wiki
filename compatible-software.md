@@ -35,6 +35,7 @@
 * RippleWOS - Does not quit with CTRL-C
 * FroggerNG - Is slow when Audio is on.
 * StormMesa - 3D acceleration not working. CPU driver works
+* Payback - Sound not working (No AHI support)
 
 ## Not working (yet)
 * ADecentPPC (060 version also does not work on development machine)
