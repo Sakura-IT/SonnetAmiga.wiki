@@ -40,9 +40,9 @@
 ## Not working (yet)
 * ADecentPPC (060 version also does not work on development machine)
 * WarpDT
+* Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 
 ## Not yet tested but going to:
-* Warp3D_CPU_PPC (early version of Wazp3D, latter not available for WarpOS)
 * Ffmpeg
 
 ## Some more interesting programs:
