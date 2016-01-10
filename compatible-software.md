@@ -40,7 +40,6 @@
 ## Not working (yet)
 * ADecentPPC (060 version also does not work on development machine)
 * WarpDT
-* Payback PPC - Uses still unsupported CHIP mem stores/reads
 
 ## Not yet tested but going to:
 * Warp3D_CPU_PPC (early version of Wazp3D, latter not available for WarpOS)
