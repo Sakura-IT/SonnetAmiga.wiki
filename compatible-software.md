@@ -26,11 +26,11 @@
 * Warp3D-PPC
 * WipeOut2097 Demo
 * GlQuake Blitz 2014 version (-ahi option)
+* Heretic II Demo
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
-* WarpSCUMM - Says no powerpc cpu found. Could be WarpSDL issue
-* WarpSDL - See WarpScumm
+* WarpSCUMM - Crashes on loading start room
 * Scout - Actually not WarpOS. Sees the type (750) but not the speed.
 * RippleWOS - Does not quit with CTRL-C
 * FroggerNG - Is slow when Audio is on.
@@ -55,7 +55,6 @@
 * Hexen
 * VoxelRace
 * WolfpacWOS
-* GCC-2.95.-3
 * VICE-WarpOS
 * WarpNeoPocott
 * SoftCinema
