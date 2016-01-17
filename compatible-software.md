@@ -31,7 +31,6 @@
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
 * WarpSCUMM - Crashes on loading start room
-* Scout - Actually not WarpOS. Sees the type (750) but not the speed.
 * RippleWOS - Does not quit with CTRL-C
 * FroggerNG - Is slow when Audio is on.
 * StormMesa - 3D acceleration not working. CPU driver works
