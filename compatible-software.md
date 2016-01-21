@@ -45,8 +45,6 @@
 
 ## Not yet tested but going to:
 * Ffmpeg
-
-## Some more interesting programs:
 * AmiGenerator
 * SID4Amiga
 * AmiHeretic
