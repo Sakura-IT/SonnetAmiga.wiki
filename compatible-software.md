@@ -28,10 +28,11 @@
 * GlQuake Blitz 2014 version (-ahi option)
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
+* vbcc
+* RippleWOS
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
-* RippleWOS - Does not quit with CTRL-C
 * FroggerNG - Is slow when Audio is on.
 * StormMesa - 3D acceleration not working. CPU driver works
 * Payback - Sound not working (No AHI support)
@@ -46,7 +47,6 @@
 * Ffmpeg
 
 ## Some more interesting programs:
-* vbcc
 * AmiGenerator
 * SID4Amiga
 * AmiHeretic
