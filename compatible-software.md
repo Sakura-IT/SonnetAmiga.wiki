@@ -37,6 +37,7 @@
 * StormMesa - 3D acceleration not working. CPU driver works
 * Payback - Sound not working (No AHI support)
 * Freespace The Great War - Sound not working
+* ScummVM WOS 0.7.1 - Sound not working
 
 ## Not working (yet)
 * ADecentPPC (060 version also does not work on development machine)
