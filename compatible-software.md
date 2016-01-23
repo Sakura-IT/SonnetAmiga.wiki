@@ -28,7 +28,6 @@
 * GlQuake Blitz 2014 version (-ahi option)
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
-* vbcc
 * RippleWOS
 
 ## Partly working
@@ -38,6 +37,7 @@
 * Payback - Sound stutters (No AHI support, PPC is using context switches to address Paula)
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
+* vbcc - Locks up randomly. A restart fixes it. Memory problem?
 
 ## Not working (yet)
 * ADecentPPC (060 version also does not work on development machine)
