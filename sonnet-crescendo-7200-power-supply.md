@@ -17,3 +17,6 @@ The following picture shows where 3.3V from an external source can be applied to
 ![Sonnet 3.3V mod pic](http://c0ff33.net/drop/sonnet33vmod.jpg)
 
 There is also an empty U8 solder place on the Sonnet. It looks suspiciously like a place for power regulator. It might be possible to install 3.3V regulator there, but it needs further investigation.
+Pinout for U8 goes:
+<-PCI Slot 1-3.3V 2-5V 3-3.3V 4-Unknown I suspect for ADJ 5-3.3V  Tab-3.3V
+i.imgur.com/FLLjX1o.png![Picture of 3.3V Regulator installed](i.imgur.com/FLLjX1o.png)
