@@ -18,13 +18,21 @@ The following picture shows where 3.3V from an external source can be applied to
 
 There is also an empty U8 solder place on the Sonnet. It looks suspiciously like a place for power regulator. It might be possible to install 3.3V regulator there, but it needs further investigation.
 Pinout for U8 goes:
+
 Towards C21
+
 1. 3.3V
+
 2. Unknown possibly ADJ for regulator
+
 3. 3.3V
+
 4. 5V
+
 5. 3.3V
+
 Towards PCI Slot
+
 Tab. 3.3V
 
 
