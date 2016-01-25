@@ -38,6 +38,7 @@
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
 * vbcc - Locks up randomly. A restart fixes it. Memory problem?
+* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
 
 ## Not working (yet)
 * ADecentPPC (060 version also does not work on development machine)
@@ -61,6 +62,5 @@
 * OglBench
 * UnRARWOS
 * WarpSNES
-* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
 * Heretic
 * Ifusion
