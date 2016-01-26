@@ -29,6 +29,7 @@
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
 * RippleWOS
+* vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
@@ -37,7 +38,6 @@
 * Payback - Sound stutters (No AHI support, PPC is using context switches to address Paula)
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
-* vbcc - Locks up randomly. A restart fixes it. Memory problem?
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
 
 ## Not working (yet)
