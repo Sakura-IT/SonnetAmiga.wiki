@@ -41,9 +41,10 @@
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
 
 ## Not working (yet)
-* ADecentPPC (060 version also does not work on development machine)
+* ADecentPPC - 060 version also does not work on development machine
 * WarpDT
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
+* VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 
 ## Not yet tested but going to:
 * Ffmpeg
@@ -55,7 +56,6 @@
 * Hexen
 * VoxelRace
 * WolfpacWOS
-* VICE-WarpOS
 * WarpNeoPocott
 * SoftCinema
 * Bzip2
