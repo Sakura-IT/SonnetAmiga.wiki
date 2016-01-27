@@ -16,24 +16,20 @@ The following PCI slot pins are used for 3.3V power:
 The following picture shows where 3.3V from an external source can be applied to the card:
 ![Sonnet 3.3V mod pic](http://c0ff33.net/drop/sonnet33vmod.jpg)
 
-There is also an empty U8 solder place on the Sonnet. It looks suspiciously like a place for power regulator. It might be possible to install 3.3V regulator there, but it needs further investigation.
-Pinout for U8 goes:
+There is also an empty `U8` solder place on the Sonnet. It is possible to install 3.3V regulator there.
 
-Towards C21
+**This pinout does not look correct.**
+
+Pinout for `U8` goes (towards `C21`).
 
 1. 3.3V
-
 2. Unknown possibly ADJ for regulator
-
 3. 3.3V
-
 4. 5V
-
 5. 3.3V
 
 Towards PCI Slot
 
 Tab. 3.3V
-
 
 ![Picture of 3.3V regulator installed](http://i.imgur.com/FLLjX1o.png)
