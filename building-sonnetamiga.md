@@ -19,6 +19,9 @@ Additionally, sonnetpatch utility needs:
 * vbcc Posixlib - 2.5 or newer.
 * vbcc AmigaOS 3.x target.
 
+Additioanlly, wosdb needs:
+* vbcc WarpUP target modified for Sonnet (see [[building 3rd party software for Sonnet|building-software-for-sonnet]])
+
 Note that latest stable version of vasm and vlink do not have the necessary features, you need to build them from the current source (the author of vasm/vlink does not provide daily binary builds).
 
 Building the project on AmigaOS does not require GeekGadgets installed, but finding a working version of GNU Make that does not depend on ixemul.library might be difficult.
@@ -37,6 +40,8 @@ when running make, i.e.:
 
 Path to NDK and WarpOS includes should be provided, on AmigaOS with `incluide_i:`
 assign, on UNIX-like OSes with `INCLUDE_I` environment variable. 
+
+Path to vbcc should be provided with `vbcc:` on AmigaOS and `VBCC` environment variable on UNIX.
 
 Path to vbcc PosixLib should be provided with `posixlib:` on AmigaOS and `POSIXLIB` environment variable on UNIX.
 
