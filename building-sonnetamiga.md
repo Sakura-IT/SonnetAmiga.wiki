@@ -7,7 +7,7 @@ Buliding the `sonnet.library` and associated programs requires a specially prepa
 # Prerequisites
 
 * vasm - current source as of 2016-01-21 or newer.
-* vlink - current source as of 2016-01-21 or newer.
+* vlink - current source as of 2016-02-05 or newer.
 * GNU Make - any fairly new version will suffice.
 * AmigaOS 3.9 NDK - currently this requires some manual fixing, issue #6 and below.
 * WarpOS 5.1 include files (WarpUP_V51Upd.lha on AmiNet). 
