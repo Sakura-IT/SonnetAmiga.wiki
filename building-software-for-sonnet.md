@@ -9,7 +9,7 @@ Good knowledge of Amiga development process is required to understand this docum
 ## Building C source (using VBCC)
 
 * Install the latest VBCC binaries for AmigaOS 3 and VBCC WarpOS target from http://sun.hasenbraten.de/vbcc/ .
-* You **need** to build a newer vlink, the necessary changes to vlink were introduced on 7th dec 2015. Get the daily source snapshot from http://sun.hasenbraten.de/vlink/ .
+* You **need** to build a newer vlink, the necessary changes to vlink were introduced on 5th Feb 2016. Get the daily source snapshot from http://sun.hasenbraten.de/vlink/ .
 
 Typically WarpOS programs are launched using 68k code hunk that is used to parse the arguments and open `powerpc.library`, then start the execution of PPC code. This piece of code is a part of VBCC WarpOS target (`warpup.o` file). The `sonnet.o` file distributed in SonnetAmiga is a replacement for `warpup.o`. The provided `sonnet.o` file will open `sonnet.library` instead of `powerpc.library`.
 
