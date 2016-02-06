@@ -41,6 +41,7 @@
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
 * Orbit (set NOHW on Mesa)
 * Menobox (set NOHW on Mesa)
+* Heretic hicolor mode doesn't work.
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -63,5 +64,4 @@
 * OglBench
 * UnRARWOS
 * WarpSNES
-* Heretic
 * Ifusion
