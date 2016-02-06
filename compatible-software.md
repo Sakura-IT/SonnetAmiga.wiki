@@ -39,6 +39,8 @@
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
+* Orbit (set NOHW on Mesa)
+* Menobox (set NOHW on Mesa)
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -52,7 +54,6 @@
 * SID4Amiga
 * AmiHeretic
 * Shogo
-* Orbit
 * Hexen
 * VoxelRace
 * WolfpacWOS
