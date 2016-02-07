@@ -44,6 +44,7 @@
 * Heretic hicolor mode doesn't work, requires 15 bpp mode
 * SID4Amiga command line works, GUI does not
 * WarpSNES crashes after a few minutes, higher sound quality seems to make it crash faster
+* AmiGenerator not running at full speed with sound on
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -53,7 +54,6 @@
 
 ## Not yet tested but going to:
 * Ffmpeg
-* AmiGenerator
 * AmiHeretic
 * Shogo
 * Hexen
