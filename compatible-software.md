@@ -41,7 +41,8 @@
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
 * Orbit (set NOHW on Mesa)
 * Menobox (set NOHW on Mesa)
-* Heretic hicolor mode doesn't work.
+* Heretic hicolor mode doesn't work, requires 15 bpp mode
+* SID4Amiga command line works, GUI does not
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -52,7 +53,6 @@
 ## Not yet tested but going to:
 * Ffmpeg
 * AmiGenerator
-* SID4Amiga
 * AmiHeretic
 * Shogo
 * Hexen
