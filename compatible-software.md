@@ -43,6 +43,7 @@
 * Menobox (set NOHW on Mesa)
 * Heretic hicolor mode doesn't work, requires 15 bpp mode
 * SID4Amiga command line works, GUI does not
+* WarpSNES crashes after a few minutes, higher sound quality seems to make it crash faster
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -63,5 +64,4 @@
 * Bzip2
 * OglBench
 * UnRARWOS
-* WarpSNES
 * Ifusion
