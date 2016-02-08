@@ -34,7 +34,7 @@
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
 * FroggerNG - Is slow when Audio is on.
-* StormMesa - 3D acceleration not working. CPU driver works
+* StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
 * Payback - Sound stutters (No AHI support, PPC is using context switches to address Paula)
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
