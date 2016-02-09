@@ -31,6 +31,7 @@
 * RippleWOS
 * vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
 * Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
+* Crossfire II demo
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
