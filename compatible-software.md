@@ -19,7 +19,7 @@
 * SysSpeed
 * WhichAmiga
 * WarpAMP
-* AmigaAMP external WOS MP3 decoder (Streaming not fully working)
+* AmigaAMP external WOS MP3 decoder
 * DNetc
 * chunkyppc.library
 * Earth2140 Demo
