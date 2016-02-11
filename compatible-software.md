@@ -49,6 +49,7 @@
 * AmiGenerator not running at full speed with sound on.  "T" version runs almost perfect with frameskip 2
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
 * Hexen runs at 320x200 (engine limitation?) crashes on second launch
+* GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable.
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
