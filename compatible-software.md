@@ -41,20 +41,20 @@
 * Payback - Sound stutters (No AHI support, PPC is using context switches to address Paula)
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
-* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid)
+* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid); works ok with REQUESTER arg, tested a few ROMs, Street Fighter era games are too slow/crash quickly
 * Orbit now works with HW Rendering (does it?)
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
 * WarpSNES crashes after a few minutes, higher sound quality seems to make it crash faster
 * AmiGenerator not running at full speed with sound on.  "T" version runs almost perfect with frameskip 2
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
+* Hexen runs at 320x200 (engine limitation?) crashes on second launch
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
 * WarpDT
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
-* Hexen freezes loading patches, appears to be an RTGmaster.library issue
 
 ## Not yet tested but going to:
 * Ffmpeg
