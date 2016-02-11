@@ -55,6 +55,7 @@
 * WarpDT
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
+* Space0.9b Program looks for a 15-bit mode
 
 ## Not yet tested but going to:
 * Ffmpeg
