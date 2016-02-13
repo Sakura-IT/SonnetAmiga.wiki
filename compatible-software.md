@@ -46,11 +46,12 @@
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
 * WarpSNES crashes after a few minutes, higher sound quality seems to make it crash faster
-* AmiGenerator not running at full speed with sound on.  "T" version runs almost perfect with frameskip 2
+* AmiGenerator not running at full speed with sound on.  "T" version runs almost perfect with frameskip 2. Both run fine with frameskip 2 and rate 11025
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
 * Hexen runs at 320x200 (engine limitation?) crashes on second launch
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
+* RTGMaster libraries work but crashes on second launch of an application
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
