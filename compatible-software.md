@@ -41,7 +41,7 @@
 * Payback - Sound stutters (No AHI support, PPC is using context switches to address Paula)
 * Freespace The Great War - Sound not working
 * ScummVM WOS 0.7.1 - Sound not working
-* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid); works ok with REQUESTER arg, tested a few ROMs, Street Fighter era games are too slow/crash quickly
+* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid); 
 * Orbit now works with HW Rendering (does it?)
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
@@ -52,6 +52,8 @@
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
 * RTGMaster libraries work but crashes on second launch of an application
+* Mame, Amidog version runs but gurus with 8100 00FF after a few minutes
+* NeoMame, Amidog version runs but gurus with 8100 00FF after a few minutes 
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -59,6 +61,7 @@
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 * Space0.9b Program looks for a 15-bit mode
+* OglBench
 
 ## Not yet tested but going to:
 * Ffmpeg
@@ -67,7 +70,6 @@
 * WarpNeoPocott
 * SoftCinema
 * Bzip2
-* OglBench
 * UnRARWOS
 * Ifusion
 * AMP2
