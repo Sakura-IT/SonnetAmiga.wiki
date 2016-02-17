@@ -54,6 +54,7 @@
 * RTGMaster libraries work but crashes on second launch of an application
 * Mame, Amidog version runs but gurus with 8100 00FF after a few minutes
 * NeoMame, Amidog version runs but gurus with 8100 00FF after a few minutes 
+* PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen doesn't work, sound is good.  
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
