@@ -64,13 +64,13 @@
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion black screen or sometimes corrupted screen with repeating white horizonal lines.  Moving mouse or keyboard results in Input-Handler crashing with error 8000 0004.  Reads correct CPUClk and BusClk
+* SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
 
 ## Not yet tested but going to:
 * Ffmpeg
 * AmiHeretic
 * VoxelRace
 * WarpNeoPocott
-* SoftCinema
 * Bzip2
 * UnRARWOS
 * AMP2
