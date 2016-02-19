@@ -52,7 +52,7 @@
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
 * RTGMaster libraries work but crashes on second launch of an application
-* Mame, Amidog version runs but gurus with 8100 00FF after a few minutes
+* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 11025 frameskip 1. With rate 22050 is slow/sound is not fluid
 * NeoMame Amidog version runs well with Neo Geo games with rate 11025 frameskip 1, rate 22050 is a little slow when many sounds are playing.
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen doesn't work, sound is good.  
 
