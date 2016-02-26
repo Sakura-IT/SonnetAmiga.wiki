@@ -45,15 +45,15 @@
 * Orbit now works with HW Rendering (does it?)
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
-* WarpSNES crashes after a few minutes, higher sound quality seems to make it crash faster
-* AmiGenerator not running at full speed with sound on.  "T" version and full run fine with frameskip 2 and rate 11025
+* WarpSNES sound crashes after a few minutes, higher sound quality seems to make it crash faster.  Depending on AHI driver used, may continue playing for a long time without sound.
+* AmiGenerator runs near perfect with rate 22050 frameskip 2
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
 * Hexen runs at 320x200 (engine limitation?) crashes on second launch
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
 * RTGMaster libraries work but crashes on second launch of an application
-* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 11025 frameskip 1. With rate 22050 is slow/sound is not fluid
-* NeoMame Amidog version runs well with Neo Geo games with rate 11025 frameskip 1, rate 22050 is a little slow when many sounds are playing.
+* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
+* NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slow with sound on, rate 11025 frameskip 3 is nearly playable, runs very fast with sound off, tested with Genesis/Sonic
 
