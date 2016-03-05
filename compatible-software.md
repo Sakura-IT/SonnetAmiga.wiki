@@ -45,7 +45,7 @@
 * Orbit now works with HW Rendering (does it?)
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
-* WarpSNES sound crashes after a few minutes, higher sound quality seems to make it crash faster.  Depending on AHI driver used, may continue playing for a long time without sound.
+* WarpSNES Build 110 sound works depending on AHI mode or quality set on launch.
 * AmiGenerator runs near perfect with rate 22050 frameskip 2
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
 * Hexen runs at 320x200 (engine limitation?) crashes on second launch
