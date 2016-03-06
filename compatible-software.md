@@ -64,7 +64,7 @@
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
-* Ifusion black screen or sometimes corrupted screen with repeating white horizonal lines.  Moving mouse or keyboard results in Input-Handler crashing with error 8000 0004.  Reads correct CPUClk and BusClk
+* Ifusion black screen or sometimes corrupted screen with repeating white horizonal lines.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
 
 ## Not yet tested but going to:
