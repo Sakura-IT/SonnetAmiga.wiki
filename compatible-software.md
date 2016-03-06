@@ -55,7 +55,7 @@
 * Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
-* MESS Amidog version runs slow with sound on, rate 11025 frameskip 3 is nearly playable, runs very fast with sound off, tested with Genesis/Sonic
+* MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
