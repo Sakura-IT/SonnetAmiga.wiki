@@ -33,27 +33,28 @@
 * Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
 * Crossfire II demo
 * Doggy
+* AMP2
+* Payback - Slows down to 603e speed due to audio hardware banging.
+* Freespace The Great War
+* ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.
+* WarpSNES
+* AmiGenerator runs near perfect with rate 22050 frameskip 2
+* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
+* NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
 * FroggerNG - Is slow when Audio is on.
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
-* Payback - Sound stutters (No AHI support, PPC is using context switches to address Paula)
-* Freespace The Great War - Sound not working
-* ScummVM WOS 0.7.1 - Sound not working
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid); 
 * Orbit now works with HW Rendering (does it?)
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
-* WarpSNES Build 110 sound works depending on AHI mode or quality set on launch.
-* AmiGenerator runs near perfect with rate 22050 frameskip 2
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
 * Hexen runs at 320x200 (engine limitation?) crashes on second launch
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
 * RTGMaster libraries work but crashes on second launch of an application
-* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
-* NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 
@@ -74,4 +75,3 @@
 * WarpNeoPocott
 * Bzip2
 * UnRARWOS
-* AMP2
