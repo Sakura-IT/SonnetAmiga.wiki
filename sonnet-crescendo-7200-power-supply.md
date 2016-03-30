@@ -4,7 +4,7 @@ Sonnet is a 5V card, which **requires** the additional 3.3V auxiliary power rail
 
 The following Mediator models provide the necessary 3.3V power rail:
 * Mediator 3000Di
-* Mediator 4000Di 3V (not tested yet)
+* Mediator 4000Di 3V
 * Mediator 1200TX
 
 If your Mediator does not provide the 3.3V rail, Sonnet can still be modded to work, by attaching external source of 3.3V power. This is **not recommended**, as power from 3.3V lines on Sonnet will be fed back onto the PCI backplane. 
