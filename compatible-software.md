@@ -57,6 +57,7 @@
 * RTGMaster libraries work but crashes on second launch of an application
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
+* Earth2140 - No sound
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
