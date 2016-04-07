@@ -68,11 +68,10 @@
 * OglBench
 * Ifusion black screen or sometimes corrupted screen with repeating white horizonal lines.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
+* Warp Emulation Suite (aka WES) WarpMame, WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott launches but crashes within a minute after launch, higher resolutions (640+) go further but still crash and seem slow.
 
 ## Not yet tested but going to:
 * Ffmpeg
-* AmiHeretic
 * VoxelRace
-* WarpNeoPocott
 * Bzip2
 * UnRARWOS
