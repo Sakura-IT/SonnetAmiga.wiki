@@ -58,10 +58,10 @@
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound
+* WarpDT WarpJPEG WarpPNG seem to work, more testing needed.
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
-* WarpDT
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 * Space0.9b Program looks for a 15-bit mode
