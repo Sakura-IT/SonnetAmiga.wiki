@@ -61,6 +61,7 @@
 * WarpDT WarpJPEG WarpPNG seem to work, more testing needed.
 
 ## Not working (yet)
+* Shogo full game - Starts up correctly. Turn off tripple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
 * ADecentPPC - 060 version also does not work on development machine
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
