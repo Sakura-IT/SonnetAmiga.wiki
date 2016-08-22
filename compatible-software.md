@@ -41,12 +41,13 @@
 * AmiGenerator runs near perfect with rate 22050 frameskip 2
 * Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
+* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
+* WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
 * FroggerNG - Is slow when Audio is on.
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
-* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame - Starts up but hangs at 'esc/ok' screen (arkanoid); 
 * Orbit now works with HW Rendering (does it?)
 * Menobox HW Rendering sometimes causes diagonal lines or black window
 * SID4Amiga command line works, GUI does not
@@ -58,7 +59,7 @@
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound
-* WarpDT WarpJPEG WarpPNG seem to work, more testing needed.
+
 
 ## Not working (yet)
 * Shogo full game - Starts up correctly. Turn off tripple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
@@ -67,9 +68,9 @@
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
-* Ifusion black screen or sometimes corrupted screen with repeating white horizonal lines.
+* Ifusion Crashes within the DSI exception handler. Pagetable register (SDR1) seems to be incorrectly set up.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
-* Warp Emulation Suite (aka WES) WarpMame, WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott launches but crashes within a minute after launch, higher resolutions (640+) go further but still crash and seem slow.
+* Warp Emulation Suite (aka WES) WarpMame, WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott launches but crashes within a minute after launch, higher resolutions (640+) go further but still crash and seem slow. -> Should be fixed in 162. Remains slow.
 
 ## Not yet tested but going to:
 * Ffmpeg
