@@ -11,7 +11,7 @@
 * ShowInfo
 * AFinch
 * AFlops
-* Quake
+* Quake 
 * Quake II
 * wosdb
 * FlashMandelWOS
@@ -25,7 +25,7 @@
 * Earth2140 Demo
 * Warp3D-PPC
 * WipeOut2097 Demo
-* GlQuake Blitz 2014 version (-ahi option)
+* GlQuake Blitz 2014 version Cowcat's 5.07 version recommended (-ahi option)
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
 * RippleWOS
@@ -38,7 +38,7 @@
 * Freespace The Great War
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.
 * WarpSNES
-* AmiGenerator runs near perfect with rate 22050 frameskip 2
+* AmiGenerator runs near perfect with args: rate 22050 frameskip 2 simple
 * Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
