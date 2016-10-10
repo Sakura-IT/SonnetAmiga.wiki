@@ -43,6 +43,7 @@
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
+* Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
