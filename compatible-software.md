@@ -12,7 +12,7 @@
 * AFinch
 * AFlops
 * Quake 
-* Quake II
+* Quake II Hyperion and Cowcat versions
 * wosdb
 * FlashMandelWOS
 * lha_wos
@@ -25,7 +25,7 @@
 * Earth2140 Demo
 * Warp3D-PPC
 * WipeOut2097 Demo
-* GlQuake Blitz 2014 version Cowcat's 5.07 version recommended (-ahi option)
+* GlQuake Blitz 2014 version Cowcat's 5.08 version recommended (-ahi option)
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
 * RippleWOS
@@ -61,6 +61,7 @@
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound. Sound is there in demo, however.
 * Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
+* Apdf with ppc.library plugin worked in build 176, currently broke
 
 ## Not working (yet)
 * Shogo full game - Starts up correctly. Turn off triple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
