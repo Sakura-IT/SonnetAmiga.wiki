@@ -44,9 +44,9 @@
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
 * Warp Emulation Suite (aka WES) WarpMame runs well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame
+* ADoomPPC (Doom I & II WADs)
 
 ## Partly working
-* ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
 * Orbit in SW mode (StormMesa)
