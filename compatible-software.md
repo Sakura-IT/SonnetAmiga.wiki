@@ -41,10 +41,9 @@
 * AmiGenerator runs near perfect with args: rate 22050 frameskip 2 simple
 * Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
-* WarpMAME http://caesar.logiqx.com/php/emulator.php?id=warpmame
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
-* Warp Emulation Suite (aka WES) WarpMame runs well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter 
+* Warp Emulation Suite (aka WES) WarpMame runs well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame
 
 ## Partly working
 * ADoomPPC (Doom I & II WADs) - Gurus with a memory corrupt at exit (so fully playable)
@@ -57,7 +56,7 @@
 * Hexen runs at 320x200 (engine limitation?) crashes on second launch
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
-* RTGMaster libraries work but crashes on second launch of an application
+* RTGMaster libraries work but crashes on second launch of an application (don't think so needs testing)
 * PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound. Sound is there in demo, however.
