@@ -64,7 +64,7 @@
 * Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
 
 ## Not working (yet)
-* Shogo full game - Starts up correctly. Turn off tripple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
+* Shogo full game - Starts up correctly. Turn off triple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
 * ADecentPPC - 060 version also does not work on development machine
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
@@ -72,7 +72,8 @@
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Pagetable register (SDR1) seems to be incorrectly set up.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
-* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott launches but crashes within a minute after launch, higher resolutions (640+) go further but still crash and seem slow. -> Should be fixed in 162. Remains slow.  -Needs engine testing other than MAME since build 183.
+* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott launches but crashes within a minute after launch, higher resolutions (640+) go further but still crash and seem slow. -> Should be fixed in 162. Remains slow.  Needs engine testing other than MAME since build 183.
+* FPSE games launch but lock up or have severely corrupted graphics in Interpretive mode.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
 
 ## Not yet tested but going to:
 * Ffmpeg
