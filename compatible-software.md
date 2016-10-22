@@ -33,7 +33,7 @@
 * Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
 * Crossfire II demo
 * Doggy
-* AMP2
+* AMP2, do plugins for other codecs work, or does that require .key?
 * Payback - Slows down to 603e speed due to audio hardware banging.
 * Freespace The Great War
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.
@@ -45,6 +45,10 @@
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
 * Warp Emulation Suite (aka WES) WarpMame runs well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame
 * ADoomPPC (Doom I & II WADs)
+* Apdf with ppc.library plugin, fixed in 185
+* WarpHexen runs at 320x200, doesn't allow higher resolutions
+* RTGMaster libraries
+* PPCLibemu  
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
@@ -53,15 +57,12 @@
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * SID4Amiga command line works, GUI does not
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
-* Hexen runs at 320x200 (engine limitation?) crashes on second launch
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
-* RTGMaster libraries work but crashes on second launch of an application (don't think so needs testing)
-* PPCLibemu tested with Nbench, works fine with build 92.  VAxen (PowerUP version of Hexen) runs very slow in a window, fullscreen works slowly, -directcgx does not work, sound is good.  
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound. Sound is there in demo, however.
 * Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
-* Apdf with ppc.library plugin worked in build 176, currently broke
+* Vaxen (PowerUP version of Hexen) runs very slow, -directcgx does not work, Midi and SFX work.
 
 ## Not working (yet)
 * Shogo full game - Starts up correctly. Turn off triple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
