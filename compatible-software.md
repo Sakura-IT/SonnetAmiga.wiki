@@ -44,7 +44,7 @@
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
 * Warp Emulation Suite (aka WES) WarpMame runs well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame
-* ADoomPPC (Doom I & II WADs)
+* ADoomPPC (Doom I & II WADs) Crashes if -music option is used with MIDI_Instruments in dir
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
 * RTGMaster libraries
@@ -58,6 +58,7 @@
 * SID4Amiga command line works, GUI does not
 * WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
+* Shogo full game works, sound is a little fast when characters are talking.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound. Sound is there in demo, however.
