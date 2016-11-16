@@ -43,7 +43,7 @@
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
-* Warp Emulation Suite (aka WES) WarpMame runs well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame
+* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable for good speed in latest games
 * ADoomPPC (Doom I & II WADs) Crashes if -music option is used with MIDI_Instruments in dir
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
@@ -74,7 +74,7 @@
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Pagetable register (SDR1) seems to be incorrectly set up.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
-* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott launches but crashes within a minute after launch, higher resolutions (640+) go further but still crash and seem slow. -> Should be fixed in 162. Remains slow.  Needs engine testing other than MAME since build 183.
+* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of MESS and NeoPocott since build 183.  After build >188 MAME and Neo work quite well.
 * FPSE games launch but lock up or have severely corrupted graphics in Interpretive mode.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
 
 ## Not yet tested but going to:
