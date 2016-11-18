@@ -66,13 +66,12 @@
 * Vaxen (PowerUP version of Hexen) runs very slow, -directcgx does not work, Midi and SFX work.
 
 ## Not working (yet)
-* Shogo full game - Starts up correctly. Turn off triple buffering to avoid screen flickering. Crashes on various time points in the game itself (Mostly already during first level). Seems to miss textures here and there (if I compare software rendering vs Voodoo rendering). The crash is very hard. Sonnet is no longer recognized. Probably overwrites PCI and/or mediator config memory somewhere.
 * ADecentPPC - 060 version also does not work on development machine
 * Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
-* Ifusion Crashes within the DSI exception handler. Pagetable register (SDR1) seems to be incorrectly set up.
+* Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
 * Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of MESS and NeoPocott since build 183.  After build >188 MAME and Neo work quite well.
 * FPSE games launch but lock up or have severely corrupted graphics in Interpretive mode.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
