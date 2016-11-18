@@ -53,6 +53,8 @@
 * WOSIdle
 * WarpStat
 * ShowTasks
+* Warp3D_CPU_PPC (Read documentation carefully regarding env settings)
+* WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
@@ -60,7 +62,6 @@
 * Orbit in SW mode (StormMesa)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * SID4Amiga command line works, GUI does not
-* WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
 * Shogo full game works, sound is a little fast when characters are talking.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
@@ -71,7 +72,6 @@
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
-* Warp3D_CPU_PPC - Crashes with 80000004 guru on opening screen (A6 = 0)
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
