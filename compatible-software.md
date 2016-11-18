@@ -48,7 +48,11 @@
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
 * RTGMaster libraries
-* PPCLibemu  
+* PPCLibemu 
+* Stat
+* WOSIdle
+* WarpStat
+* ShowTasks
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
