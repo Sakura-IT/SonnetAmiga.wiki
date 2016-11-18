@@ -56,7 +56,7 @@
 * Orbit in SW mode (StormMesa)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * SID4Amiga command line works, GUI does not
-* WolfpacWOS runs fine with sound at 320x200, higher resolutions the sound doesn't work
+* WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
 * Shogo full game works, sound is a little fast when characters are talking.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
