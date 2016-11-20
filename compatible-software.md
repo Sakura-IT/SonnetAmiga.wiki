@@ -44,7 +44,7 @@
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
 * Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable for good speed in latest games
-* ADoomPPC (Doom I & II WADs) Crashes if -music option is used with MIDI_Instruments in dir
+* ADoomPPC (Doom I & II WADs)
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
 * RTGMaster libraries
