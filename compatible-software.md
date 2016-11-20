@@ -77,7 +77,7 @@
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
 * SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
-* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of MESS and NeoPocott since build 183.  After build >188 MAME and Neo work quite well.
+* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of NeoPocott since build 183.  After build >188 MAME and Neo work quite well.  MESS tested with Genesis and Sonic ~25FPS.
 * FPSE games launch but lock up or have severely corrupted graphics in Interpretive mode.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
 
 ## Not yet tested but going to:
