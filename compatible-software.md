@@ -25,7 +25,7 @@
 * Earth2140 Demo
 * Warp3D-PPC
 * WipeOut2097 Demo
-* GlQuake Blitz 2014 version Cowcat's 5.08 version recommended (-ahi option)
+* GlQuake Blitz 2014 version Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
 * RippleWOS
