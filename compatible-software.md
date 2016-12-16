@@ -56,6 +56,7 @@
 * Warp3D_CPU_PPC (Read documentation carefully regarding env settings)
 * WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
 * UltimatePPC (the program on Aminet, not the board).
+* BogoMips (see git for source). 1016.96 yeah! :-P
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
