@@ -65,7 +65,7 @@
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * SID4Amiga command line works, GUI does not
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
-* Shogo full game works, sound is a little fast when characters are talking.
+* Shogo full game works, sound is a little fast when characters are talking. Missings sounds and portraits.
 * Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Earth2140 - No sound. Sound is there in demo, however.
