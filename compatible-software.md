@@ -55,6 +55,7 @@
 * ShowTasks
 * Warp3D_CPU_PPC (Read documentation carefully regarding env settings)
 * WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
+* UltimatePPC (the program on Aminet, not the board).
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
@@ -69,6 +70,8 @@
 * Earth2140 - No sound. Sound is there in demo, however.
 * Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
 * Vaxen (PowerUP version of Hexen) runs very slow, -directcgx does not work, Midi and SFX work.
+* SoftCinema now at least plays QT (Cinepak Radius) movies (tested with Shogo and FreeSpace movies).
+* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of NeoPocott since build 183.  After build >188 MAME and Neo work quite well.  MESS tested with Genesis and Sonic ~25FPS.
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -76,8 +79,6 @@
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
-* SoftCinema requester opens, detects video dimensions, but crashes when opening video.  Codec included has PPC.library call
-* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of NeoPocott since build 183.  After build >188 MAME and Neo work quite well.  MESS tested with Genesis and Sonic ~25FPS.
 * FPSE games launch but lock up or have severely corrupted graphics in Interpretive mode.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
 
 ## Not yet tested but going to:
