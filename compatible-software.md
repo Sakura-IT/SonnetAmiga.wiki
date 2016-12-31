@@ -43,7 +43,7 @@
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
-* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable for good speed in latest games
+* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable and -blitppc for good speed in latest games.  
 * ADoomPPC (Doom I & II WADs)
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
@@ -61,7 +61,6 @@
 * FFMPEG
 * Earth2140
 * GLMatrix (edit executable for widescreen modes)
-* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott needs testing.  After build >188 MAME and Neo work quite well.  MESS tested with Genesis and Sonic ~25FPS.  Need to run speedhack and -blitppc option.
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well.
@@ -91,3 +90,4 @@
 * VoxelRace
 * Bzip2
 * UnRARWOS
+* Warp Emulation Suite (aka WES) WarpNeoPocott needs testing
