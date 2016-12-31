@@ -35,10 +35,10 @@
 * Doggy
 * AMP2, do plugins for other codecs work, or does that require .key?
 * Payback - Slows down to 603e speed due to audio hardware banging.
-* Freespace The Great War
+* Freespace The Great War (do cinematics work?)
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.
 * WarpSNES
-* AmiGenerator runs near perfect with args: rate 22050 frameskip 2 simple
+* AmiGenerator runs near perfect (with 1MB of L2 cache) with args: rate 22050 frameskip 2 simple
 * Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
@@ -47,7 +47,7 @@
 * ADoomPPC (Doom I & II WADs)
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
-* RTGMaster libraries
+* RTGMaster libraries - needs retesting
 * PPCLibemu 
 * Stat
 * WOSIdle
@@ -58,22 +58,25 @@
 * UltimatePPC (the program on Aminet, not the board).
 * BogoMips (see git for source). 1016.96 yeah! :-P
 * E-UAE (or UAEWOS 0.8.12). Tested with AIBB, Test Drive, James Pond.
+* FFMPEG
+* Earth2140
+* GLMatrix (edit executable for widescreen modes)
+* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott needs testing.  After build >188 MAME and Neo work quite well.  MESS tested with Genesis and Sonic ~25FPS.  Need to run speedhack and -blitppc option.
 
 ## Partly working
-* FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well
+* FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well.
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
 * Orbit in SW mode (StormMesa)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * SID4Amiga command line works, GUI does not
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
-* Shogo full game works, sound is a little fast when characters are talking. Missings sounds and portraits.
-* Shogodemo game launches, cleared env/warp3d/forceversion now mild graphics glitches, sound works in menu then stops once game starts.
+* Shogo full game works, sound is a little fast when characters are talking. Missing sounds and portraits on some configs.
+* Shogodemo game works, sound is a little fast
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
-* Earth2140 - No sound. Sound is there in demo, however.
 * Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
 * Vaxen (PowerUP version of Hexen) runs very slow, -directcgx does not work, Midi and SFX work.
 * SoftCinema now at least plays QT (Cinepak Radius) movies (tested with Shogo and FreeSpace movies).
-* Warp Emulation Suite (aka WES) WarpMameClassic, WarpNeoMAME, WarpNeoMameClassic, WarpNeoPocott Needs engine testing of NeoPocott since build 183.  After build >188 MAME and Neo work quite well.  MESS tested with Genesis and Sonic ~25FPS.
+* Tornado 3d-lots of issues
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -81,10 +84,10 @@
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
-* FPSE games launch but lock up or have severely corrupted graphics in Interpretive mode.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
+* FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
+* Hollywood applications
 
 ## Not yet tested but going to:
-* Ffmpeg
 * VoxelRace
 * Bzip2
 * UnRARWOS
