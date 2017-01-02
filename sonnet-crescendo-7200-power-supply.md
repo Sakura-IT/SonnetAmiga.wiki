@@ -24,7 +24,7 @@ There is also an empty `U8` solder place on the Sonnet. It is possible to instal
 Pinout for `U8` goes (towards `C21`).
 
 1. 3.3V
-2. Unknown possibly ADJ for regulator NOTE THIS PAD IS NOT CONNECTED TO REGULATOR, the WIRE GOES FROM VRM GND TO THE GND PAD.
+2. Unknown possibly ADJ for regulator NOTE THIS PAD IS NOT CONNECTED TO REGULATOR, the WIRE GOES FROM VRM GND TO THE GND PAD at C21.
 3. 3.3V
 4. 5V
 5. 3.3V
