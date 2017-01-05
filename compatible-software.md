@@ -83,7 +83,7 @@
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
-* FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Tested Syndicate and Metal Slug.  Compiler mode crashes shortly after launch.  
+* FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Compiler mode working in 203b.  Syndicate Wars appears to be running well in Compiler mode.
 * Hollywood applications
 
 ## Not yet tested but going to:
