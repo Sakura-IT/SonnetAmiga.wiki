@@ -76,6 +76,7 @@
 * Vaxen (PowerUP version of Hexen) runs very slow, -directcgx does not work, Midi and SFX work.
 * SoftCinema now at least plays QT (Cinepak Radius) movies (tested with Shogo and FreeSpace movies).
 * Tornado 3d-lots of issues
+* FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Compiler mode working in 203b.  Syndicate Wars appears to be running well (no graphics or speed problems) in Compiler mode.
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
@@ -83,7 +84,6 @@
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
-* FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Compiler mode working in 203b.  Syndicate Wars appears to be running well in Compiler mode.
 * Hollywood applications
 
 ## Not yet tested but going to:
