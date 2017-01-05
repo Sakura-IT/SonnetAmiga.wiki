@@ -8,3 +8,4 @@
 
 * [[Building 3rd party software for Sonnet|building-software-for-sonnet]]
 
+* [[Sonnet L2 Cache SRAM|Sonnet L2 Cache SRAM]]
