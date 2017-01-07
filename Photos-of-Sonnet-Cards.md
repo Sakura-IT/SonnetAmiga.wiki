@@ -1,4 +1,4 @@
-Sonnet Crescendo 7200-400/512 chip side of board with heatsink removed
+Sonnet Crescendo 7200-400/512 chip side of board with heatsink removed and a sloppy 3.3V VRM Modification
 ![](http://i.imgur.com/YUheYrW.jpg)
 
 Sonnet Crescendo 7200-500/1M back side of board
