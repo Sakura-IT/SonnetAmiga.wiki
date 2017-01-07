@@ -11,3 +11,5 @@
 * [[Sonnet L2 Cache SRAM|Sonnet L2 Cache SRAM]]
 
 * [[Photos of Sonnet Cards|Photos-of-Sonnet-Cards]]
+
+* [[CPU and Chipset Documentation|CPU-and-Chipset-Documentation]]
