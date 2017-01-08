@@ -1,5 +1,5 @@
 The CPU PLL Configuration is located here:
-(![CPU PLL_CFG](http://i.imgur.com/9R6dwzQ.jpg))
+![CPU PLL_CFG](http://i.imgur.com/9R6dwzQ.jpg)
 
 From Page 32 of MPC750 Hardware Specifications
 ![CPU PLL_CFG](http://i.imgur.com/kGzO1IW.png)
