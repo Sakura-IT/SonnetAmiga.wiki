@@ -4,7 +4,7 @@ Memory, DMA, PCI, I2C controller
 
 [MPC107 User Manual](http://cache.freescale.com/files/32bit/doc/ref_manual/MPC107UM.pdf)
 
-PowerPC G3 CPU
+PowerPC G3 750 CPU
 
 [MPC750 Hardware Specifications](http://www.nxp.com/assets/documents/data/en/data-sheets/MPC750EC.pdf)
 
