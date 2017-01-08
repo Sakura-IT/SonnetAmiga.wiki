@@ -63,7 +63,7 @@
 * GLMatrix (edit executable for widescreen modes)
 
 ## Partly working
-* FroggerNG - Is slow when Audio is on, 512x384@16bpp Mpeg2/MP2 or DivX plays well.
+* FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
 * Orbit in SW mode (StormMesa)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
