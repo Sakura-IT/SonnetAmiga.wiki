@@ -57,7 +57,7 @@
 * WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
 * UltimatePPC (the program on Aminet, not the board).
 * BogoMips (see git for source). 1016.96 yeah! :-P
-* E-UAE (or UAEWOS 0.8.12). Tested with AIBB, Test Drive, James Pond.
+* E-UAE (or UAEWOS 0.8.12). Tested with Workbench 3.9/RTG, AIBB, Test Drive, James Pond.
 * FFMPEG
 * Earth2140
 * GLMatrix (edit executable for widescreen modes)
