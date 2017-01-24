@@ -11,8 +11,9 @@
 * ShowInfo
 * AFinch
 * AFlops
-* Quake 
-* Quake II Hyperion and Cowcat versions
+* QuakeGL  
+* Quake II Cowcat version
+* Quake II Hyperion version works with mods
 * wosdb
 * FlashMandelWOS
 * lha_wos
@@ -23,8 +24,10 @@
 * DNetc
 * chunkyppc.library
 * Earth2140 Demo
+* Earth2140 Full
 * Warp3D-PPC
 * WipeOut2097 Demo
+* Wipeout2097 Full
 * (Blitz)GlQuake Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
 * Heretic II Demo
 * WarpSCUMM / WarpSDL (Tested with tentacle)
@@ -32,18 +35,19 @@
 * vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
 * Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
 * Crossfire II demo
+* Crossfire II full (seems to work with FM801 PCI audio OK)
 * Doggy
 * AMP2, do plugins for other codecs work, or does that require .key?
 * Payback - Slows down to 603e speed due to audio hardware banging.
 * Freespace The Great War (do cinematics work?)
-* ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.
-* WarpSNES
+* ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
+* WarpSNES (only use Paula 8-bit DMA)
 * AmiGenerator runs near perfect (with 1MB of L2 cache) with args: rate 22050 frameskip 2 simple
-* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 2
+* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 1 or 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
-* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable and -blitppc for good speed in latest games.  
+* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter, AvP, etc http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable and -blitppc for good speed in later games.  WarpMess works but is slow running Genesis.
 * ADoomPPC (Doom I & II WADs)
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
@@ -59,7 +63,6 @@
 * BogoMips (see git for source). 1016.96 yeah! :-P
 * E-UAE (or UAEWOS 0.8.12). Tested with Workbench 3.9/RTG, AIBB, Test Drive, James Pond.
 * FFMPEG
-* Earth2140
 * GLMatrix (edit executable for widescreen modes)
 
 ## Partly working
