@@ -8,7 +8,7 @@ The following Mediator models provide the necessary 3.3V power rail:
 * Mediator 4000D 3V
 * Mediator 1200TX / 1200TXblack
 
-If your Mediator does not provide the 3.3V rail, Sonnet can still be modded to work, by attaching external source of 3.3V power. This is **not recommended**, as power from 3.3V lines on Sonnet will be fed back onto the PCI backplane. 
+If your Mediator does not provide the 3.3V rail, Sonnet can still be modded to work, by attaching external source of 3.3V power. This is **not recommended**, as power from 3.3V lines on Sonnet might be fed back onto the PCI backplane. 
 That being said, this method has been used for a year now with no problems noticed.
 
 The following PCI slot pins are used for 3.3V power: 
