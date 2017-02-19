@@ -30,6 +30,7 @@
 * Wipeout2097 Full
 * (Blitz)GlQuake Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
 * Heretic II Demo
+* Heretic II Full
 * WarpSCUMM / WarpSDL (Tested with tentacle)
 * RippleWOS
 * vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
