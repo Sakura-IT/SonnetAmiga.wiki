@@ -85,7 +85,7 @@
 
 ## Not working (yet)
 * ADecentPPC - 060 version also does not work on development machine
-* VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS (http://www.amigarulez.de/ebay/WOS_Exception.jpg)
+* VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS 
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
