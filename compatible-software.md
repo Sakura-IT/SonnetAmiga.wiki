@@ -65,6 +65,7 @@
 * E-UAE (or UAEWOS 0.8.12). Tested with Workbench 3.9/RTG, AIBB, Test Drive, James Pond.
 * FFMPEG
 * GLMatrix (edit executable for widescreen modes)
+* SopoBlock
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
@@ -73,7 +74,7 @@
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * SID4Amiga command line works, GUI does not
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
-* Shogo full game works, sound is a little fast when characters are talking. Missing sounds and portraits on some configs.
+* Shogo full game works, sound is a little fast when characters are talking.
 * Shogodemo game works, sound is a little fast
 * MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
 * Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
