@@ -1,0 +1,98 @@
+# List of compatible software
+
+## Working
+
+* Cybermand
+* CyberPi
+* Landscape
+* WarpRace
+* VoxelSpace
+* PixelOMania
+* ShowInfo
+* AFinch
+* AFlops
+* QuakeGL  
+* Quake II Cowcat version
+* Quake II Hyperion version works with mods
+* wosdb
+* FlashMandelWOS
+* lha_wos
+* SysSpeed
+* WhichAmiga
+* WarpAMP
+* AmigaAMP external WOS MP3 decoder
+* DNetc
+* chunkyppc.library
+* Earth2140 Demo
+* Earth2140 Full
+* Warp3D-PPC
+* WipeOut2097 Demo
+* Wipeout2097 Full
+* (Blitz)GlQuake Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
+* Heretic II Demo
+* Heretic II Full
+* WarpSCUMM / WarpSDL (Tested with tentacle)
+* RippleWOS
+* vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
+* Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
+* Crossfire II demo
+* Crossfire II full (seems to work with FM801 PCI audio OK)
+* Doggy
+* AMP2, do plugins for other codecs work, or does that require .key?
+* Payback - Slows down to 603e speed due to audio hardware banging.
+* Freespace The Great War (do cinematics work?)
+* ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
+* WarpSNES (only use Paula 8-bit DMA)
+* AmiGenerator runs near perfect (with 1MB of L2 cache) with args: rate 22050 frameskip 2 simple
+* Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 1 or 2
+* NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
+* WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
+* Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
+* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter, AvP, etc http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable and -blitppc for good speed in later games.  WarpMess works but is slow running Genesis.
+* ADoomPPC (Doom I & II WADs)
+* Apdf with ppc.library plugin, fixed in 185
+* WarpHexen runs at 320x200, doesn't allow higher resolutions
+* RTGMaster libraries - needs retesting
+* PPCLibemu 
+* Stat
+* WOSIdle
+* WarpStat
+* ShowTasks
+* Warp3D_CPU_PPC (Read documentation carefully regarding env settings)
+* WolfpacWOS runs fine with env:wolfpac/usertg = 1 (tested at 640x480 max)
+* UltimatePPC (the program on Aminet, not the board).
+* BogoMips (see git for source). 1016.96 yeah! :-P
+* E-UAE (or UAEWOS 0.8.12). Tested with Workbench 3.9/RTG, AIBB, Test Drive, James Pond.
+* FFMPEG
+* GLMatrix (edit executable for widescreen modes)
+* SopoBlock
+
+## Partly working
+* FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
+* StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
+* Orbit in SW mode (StormMesa)
+* Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
+* SID4Amiga command line works, GUI does not
+* GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
+* Shogo full game works, sound is a little fast when characters are talking.
+* Shogodemo game works, sound is a little fast
+* MESS Amidog version runs slightly slow with sound on, rate 11025 frameskip 2 is playable or rate 22050 frameskip 3, runs very fast with sound off, tested with Genesis/Sonic
+* Amidi PPC Software Driver works to play Midis via Workbench, using Amidi PPC Software Driver in Exult is very slow.
+* Vaxen (PowerUP version of Hexen) runs very slow, -directcgx does not work, Midi and SFX work.
+* SoftCinema now at least plays QT (Cinepak Radius) movies (tested with Shogo and FreeSpace movies).
+* Tornado 3d-lots of issues
+* FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Compiler mode working in 203b.  Syndicate Wars appears to be running well (no graphics or speed problems) in Compiler mode.
+
+## Not working (yet)
+* ADecentPPC - 060 version also does not work on development machine
+* VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS 
+* Space0.9b Program looks for a 15-bit mode
+* OglBench
+* Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
+* Hollywood applications
+
+## Not yet tested but going to:
+* VoxelRace
+* Bzip2
+* UnRARWOS
+* Warp Emulation Suite (aka WES) WarpNeoPocott needs testing
