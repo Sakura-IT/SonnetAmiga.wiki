@@ -38,7 +38,7 @@
 * Crossfire II demo
 * Crossfire II full (seems to work with FM801 PCI audio OK)
 * Doggy
-* AMP2, do plugins for other codecs work, or does that require .key?
+* AMP2 runs well, still unknown whether plugins work
 * Payback - Slows down to 603e speed due to audio hardware banging.
 * Freespace The Great War (do cinematics work?)
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
@@ -66,13 +66,14 @@
 * FFMPEG
 * GLMatrix (edit executable for widescreen modes)
 * SopoBlock
+* SID4Amiga
+* ProstationAudio seems to work, I think PPC is only used for importing MP3s
+* Vmac old, slow, buggy and only supports AGA (working as intended)
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
-* Orbit in SW mode (StormMesa)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
-* SID4Amiga command line works, GUI does not
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
 * Shogo full game works, sound is a little fast when characters are talking.
 * Shogodemo game works, sound is a little fast
@@ -82,14 +83,15 @@
 * SoftCinema now at least plays QT (Cinepak Radius) movies (tested with Shogo and FreeSpace movies).
 * Tornado 3d-lots of issues
 * FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Compiler mode working in 203b.  Syndicate Wars appears to be running well (no graphics or speed problems) in Compiler mode.
+* Hollywood applications are pretty slow, tested with Fairies Screensaver and Fullscreen Alarm Clock
 
 ## Not working (yet)
+* Orbit in SW mode (StormMesa) not working with new version
 * ADecentPPC - 060 version also does not work on development machine
 * VICE-WarpOS - Program accesses $0. Apparently, it also crashes original WarpOS 
 * Space0.9b Program looks for a 15-bit mode
 * OglBench
 * Ifusion Crashes within the DSI exception handler. Adjusts SDR1 register (MMU) which is currently not supported.
-* Hollywood applications
 
 ## Not yet tested but going to:
 * VoxelRace
