@@ -1,3 +1,5 @@
+**THIS ARTICLE IS OUTDATED AND CONCERNING OLD SONNET.LIBRARY THAT REQUIRED PATCHED BINARIES! Third party software is currently built in exactly the same way as for old H&P WarpOS. No changes necessary to dev environment. Preferred compiler is VBCC with unmodified WarpOS target.**
+
 # Building 3rd party software for SonnetAmiga
 
 The SonnetAmiga project aims at API and ABI compatibility with WarpOS. However, due to drastically different hardware architecture, we could not avoid a few minor incompatibilities. These can either be solved by rebuilding software from source, or by patching. 
