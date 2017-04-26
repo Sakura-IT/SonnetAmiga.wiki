@@ -2,7 +2,7 @@
 
 This article contains information related to the build process.
 
-Buliding the `sonnet.library` and associated programs requires a specially prepared development environment. 
+Buliding the Sonnet `powerpc.library` and associated programs requires a specially prepared development environment. 
 
 # Prerequisites
 
@@ -16,7 +16,6 @@ Buliding the `sonnet.library` and associated programs requires a specially prepa
 
 Additionally, sonnetpatch utility needs:
 * vbcc 0.9d or newer.
-* vbcc Posixlib - 2.5 or newer.
 * vbcc AmigaOS 3.x target.
 
 Additioanlly, wosdb needs:
@@ -43,13 +42,10 @@ assign, on UNIX-like OSes with `INCLUDE_I` environment variable.
 
 Path to vbcc should be provided with `vbcc:` on AmigaOS and `VBCC` environment variable on UNIX.
 
-Path to vbcc PosixLib should be provided with `posixlib:` on AmigaOS and `POSIXLIB` environment variable on UNIX.
-
 For example (on UNIX):
 ```
 $ INCLUDE_I=/opt/amiga-cross/NDK_3.9/Include/include_i/
-$ POSIXLIB=/opt/amiga-cross/posixlib/
-$ export INCLUDE_I POSIXLIB
+$ export INCLUDE_I
 ```
 Obviously, when building on UNIX, WarpOS includes must also be installed below
 `INCLUDE_I` path.
