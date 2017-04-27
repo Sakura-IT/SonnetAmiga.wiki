@@ -17,3 +17,5 @@
 * [[CPU and Chipset Documentation|CPU-and-Chipset-Documentation]]
 
 * [[Sonnet CPU and MPC107 Clocks|Sonnet-Hardware-Clocks]]
+
+* [[Component reference|Signal-Component-Reference]]
