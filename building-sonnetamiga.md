@@ -14,12 +14,10 @@ Buliding the Sonnet `powerpc.library` and associated programs requires a special
 * patch - if you want to automatically fix the NDK (available on AmiNet).
 * lha - for automatically packaging the build results.
 
-Additionally, sonnetpatch utility needs:
+Additionally, some tools and utilities needs:
 * vbcc 0.9d or newer.
 * vbcc AmigaOS 3.x target.
-
-Additioanlly, wosdb needs:
-* vbcc WarpUP target modified for Sonnet (see [[building 3rd party software for Sonnet|building-software-for-sonnet]])
+* vbcc WarpOS target.
 
 Note that latest stable version of vasm and vlink do not have the necessary features, you need to build them from the current source (the author of vasm/vlink does not provide daily binary builds).
 
@@ -55,4 +53,4 @@ Obviously, when building on UNIX, WarpOS includes must also be installed below
 To make a lha archive of the built binaries use "distribution" target in
 Makefile:
 
-`$ make HOST=unix distribution`
+`$ make HOST=unix all distribution`
