@@ -69,6 +69,7 @@
 * SID4Amiga
 * ProstationAudio seems to work, I think PPC is only used for importing MP3s
 * Vmac old, slow, buggy and only supports AGA (working as intended)
+* TrueReality (Nintendo64 emulator) - Mario64 works fine and looks good in high resolutions as 1024x768
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
