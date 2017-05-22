@@ -1,8 +1,8 @@
 # SonnetAmiga documentation
 
-* [[Compatible software|compatible-software]]
+* [[Compatible Software (new powerpc.library version)|Compatible-Software-(PowerPC.library-version)]]
 
-* [[Compatible Software for new PowerPC.library version|Compatible-Software-(PowerPC.library-version)]]
+* [[Compatible software (deprecated sonnet.library version)|compatible-software]]
 
 * [[Powering the Sonnet Crescendo 7200|sonnet-crescendo-7200-power-supply]]
 
