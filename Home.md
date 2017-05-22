@@ -1,6 +1,6 @@
 # SonnetAmiga documentation
 
-* [[Compatible Software (new powerpc.library version)|Compatible-Software-(PowerPC.library-version)]]
+* [[Compatible software (new powerpc.library version)|Compatible-Software-(PowerPC.library-version)]]
 
 * [[Compatible software (deprecated sonnet.library version)|compatible-software]]
 
