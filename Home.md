@@ -1,14 +1,24 @@
 # SonnetAmiga documentation
 
+## End-user documentation
+
+* [[SonnetAmiga and MMU library|SonnetAmiga-and-MMU-library]]
+
+## Compatibility with existing software
+
 * [[Compatible software (new powerpc.library version)|Compatible-Software-(PowerPC.library-version)]]
 
 * [[Compatible software (deprecated sonnet.library version)|compatible-software]]
 
-* [[Powering the Sonnet Crescendo 7200|sonnet-crescendo-7200-power-supply]]
+## Developer documentation
 
 * [[Building SonnetAmiga project from source|building-sonnetamiga]]
 
 * [[Building 3rd party software for Sonnet|building-software-for-sonnet]]
+
+## Hardware documentation
+
+* [[Powering the Sonnet Crescendo 7200|sonnet-crescendo-7200-power-supply]]
 
 * [[Sonnet L2 Cache SRAM|Sonnet L2 Cache SRAM]]
 
