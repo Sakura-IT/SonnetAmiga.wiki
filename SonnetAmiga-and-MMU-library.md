@@ -9,8 +9,8 @@ You can obtain latest release from Aminet: http://aminet.net/util/libs/MMULib.lh
 Installation of MMULib package is not trivial. Please read the accompanying documentation carefully. 
 
 Please remember that:
-* MMULib provides both the `mmu.library` and CPU-specific libraries. For proper operation, correct CPU libraries shipped with MMULib should be installed. If you own a 68060 based CPU board, note that a dummy 68040.library needs to be installed, along with 68060.library from MMULib package. 
-* After installing the package it is absolutely necessary to generate a `MMU-Configuration` valid for your system. Copying this file from someone else's system is not the correct solution. MMULib ships an ARexx script (`BuildMMUConfig.rexx`) which can build this file.
+* MMULib provides both the `mmu.library` and CPU-specific libraries. For proper operation, correct CPU libraries shipped with MMULib should be installed. If you own a 68060 based CPU board, note that a dummy 68040.library needs to be installed, along with 68060.library from MMULib package on AmigaOS3.1.  AmigaOS3.9 only requires a valid 68060.library. 
+* After installing the package it is absolutely necessary to generate a `MMU-Configuration` valid for your system if you have a Phase 5 accelerator (CSMK3 or CSPPC). Copying this file from someone else's system is not the correct solution. MMULib ships an ARexx script (`BuildMMUConfig.rexx`) which can build this file.
 * Zorro space used by the Sonnet needs to be marked as CacheInhibit. If it isn't, it will not work correctly.
 
 
