@@ -20,7 +20,7 @@
 * SysSpeed
 * WhichAmiga
 * WarpAMP
-* AmigaAMP external WOS MP3 decoder
+* AmigaAMP external WOS MP3 decoder (version 2.25 works fine with SoundBlaster 16 bit stereo++ output, and Subspace PPC plugin)
 * DNetc
 * chunkyppc.library
 * Earth2140 Demo
