@@ -3,6 +3,7 @@
 ## End-user documentation
 
 * [[SonnetAmiga and MMU library|SonnetAmiga-and-MMU-library]]
+* [[Example of Known Working Settings and Libraries|Good-Config]]
 
 ## Compatibility with existing software
 
