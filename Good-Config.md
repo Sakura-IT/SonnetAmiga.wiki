@@ -13,7 +13,7 @@ PlanarOnlyDIPFDBUF = No
 ShowModes = All                       
 DoNotSetMMU = No            
 DirectColorMask = Yes     
-BlackSwitching = No 
+BlackSwitching = No  
 AmigaVideo = 31kHz                          
 
 ## ENV:Mediator
