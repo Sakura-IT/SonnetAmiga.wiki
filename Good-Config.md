@@ -1,4 +1,4 @@
-# Environment Variables:
+# Environment Variables
 ## ENV:Picasso96
 DisableAmigaBlitter No             
 AreaEndSupport Yes                   
@@ -90,7 +90,24 @@ ahi.device - ver.4.180 (44856 bytes)
 warp.library - ver.5.1 (21288 bytes)   
 ppc.library - ver.46.41 (70148 bytes)   
    
-# PCIInfo Result:
+## Showconfig
+PROCESSOR:	CPU 68060/68060fpu/68060mmu   
+CUSTOM CHIPS:	AA NTSC Alice (id=$0033), AA Lisa (id=$00F8)   
+VERS:	Kickstart version 45.57, Exec version 45.20, Disk version 45.3   
+RAM:	Node type $A, Attributes $505 (FAST), at $8000000-$FF7FFFF (127.5 meg)   
+	Node type $A, Attributes $505 (FAST), at $7000000-$7FFFFFF (16.0 meg)   
+	Node type $A, Attributes $2005 (FAST), at $70400000-$7BEFFFFF (187.0 meg)   
+	Node type $A, Attributes $703 (CHIP), at $4000-$1FFFFF (~2.0 meg)   
+	Node type $A, Attributes $2005 (FAST), at $64D00000-$64EFFFFF (2.0 meg)   
+BOARDS:   
+ Board (Index Information Ltd):   Prod=2206/33($89E/$21)   
+     (@$40000000, size 16meg, subsize same)   
+ Board (Index Information Ltd):   Prod=2206/161($89E/$A1)   
+     (@$60000000, size 512meg, subsize same)   
+ Board + ROM (HD?) (phase 5):   Prod=8512/100($2140/$64) (@$F01060 128K)   
+
+
+## PCIInfo Result
 
 Pci Device 1:  
    VendorID: $1033  
@@ -192,4 +209,42 @@ Pci Device 8:
    SubsystemID: $8029  
    IOSpace0: $40c06300 - $40c0631f  
 
+## MuScan Result
+MuScan 46.1 (02.07.2016) © THOR  
+
+68060 MMU detected.  
+MMU page size is 0x1000 bytes.  
+
+Memory map:  
+0x00000000 - 0x001FFFFF CacheInhibit Imprecise NonSerial   
+0x00200000 - 0x00BBFFFF Blank   
+0x00BC0000 - 0x00BFFFFF CacheInhibit I/O space   
+0x00C00000 - 0x00D7FFFF Blank   
+0x00D80000 - 0x00DFFFFF CacheInhibit I/O space   
+0x00E00000 - 0x00EFFFFF Blank   
+0x00F00000 - 0x00F00FFF CacheInhibit   
+0x00F01000 - 0x00F21FFF CacheInhibit I/O space   
+0x00F22000 - 0x00F7FFFF CacheInhibit   
+0x00F80000 - 0x00FFFFFF ROM CopyBack Remapped to 0x0FEE4000   
+0x01000000 - 0x06FFFFFF Blank   
+0x07000000 - 0x0801DFFF CopyBack   
+0x0801E000 - 0x08020FFF CacheInhibit   
+0x08021000 - 0x0FEE3FFF CopyBack   
+0x0FEE4000 - 0x0FF63FFF ROM CopyBack   
+0x0FF64000 - 0x0FF7FFFF CopyBack   
+0x0FF80000 - 0x0FFFFFFF CacheInhibit   
+0x10000000 - 0x3FFFFFFF Blank   
+0x40000000 - 0x40FFFFFF CacheInhibit I/O space   
+0x41000000 - 0x5FFFFFFF Blank   
+0x60000000 - 0x7FFFFFFF CacheInhibit I/O space   
+0x80000000 - 0xFFEFFFFF Blank   
+0xFFF00000 - 0xFFF7FFFF CacheInhibit   
+0xFFF80000 - 0xFFFFFFFF Blank   
+
+## MMU-Configuration
+SetCacheMode from 0x07000000 size 0x08F80000 Copyback   
+SetCacheMode from 0x70000000 size 0x0BB00000 CacheInhibit   
+SetCacheMode from 0x00000000 size 0x00200000 CacheInhibit NonSerial Imprecise   
+SetCacheMode from 0x64D00000 size 0x00200000 CacheInhibit   
+P5Init ;Required for CSPPC, others maybe not, let install script decide
 
