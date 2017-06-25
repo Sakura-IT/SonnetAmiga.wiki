@@ -2,19 +2,19 @@ This is an example of a working Sonnet system.  Configuration is A4000 16MB moth
 
 # Environment Variables
 ## ENV:Picasso96
-DisableAmigaBlitter No             
-AreaEndSupport Yes                   
-AlertSupport Yes  
-Experimental No  
-Debug No    
-EnableBootVGA No 
-PlanesToFast No     
-PlanarOnlyDIPFDBUF No     
-ShowModes All                       
-DoNotSetMMU No            
-DirectColorMask Yes     
-BlackSwitching No 
-AmigaVideo 31kHz                          
+DisableAmigaBlitter = No             
+AreaEndSupport = Yes                   
+AlertSupport = Yes  
+Experimental = No  
+Debug = No    
+EnableBootVGA = No 
+PlanesToFast = No     
+PlanarOnlyDIPFDBUF = No     
+ShowModes = All                       
+DoNotSetMMU = No            
+DirectColorMask = Yes     
+BlackSwitching = No 
+AmigaVideo = 31kHz                          
 
 ## ENV:Mediator
 MMU = No     
