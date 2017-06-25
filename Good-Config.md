@@ -1,4 +1,4 @@
-This is an example of a working Sonnet system.  Configuration is A4000 16MB motherboard towerized with a Mediator Mirage busboard, CSPPC w/128MB, Sonnet 400/1MB w/192MB, Voodoo 3-3000, FM801, 10MB NIC, Spider.  
+This is an example of a working Sonnet system.  Configuration is A4000 16MB motherboard towerized with a Mediator Mirage busboard, CSPPC w/128MB, Sonnet 400/1MB w/192MB, Voodoo 3-3000, FM801, RTL8029 10MB NIC, Spider.  
 
 # Environment Variables
 ## ENV:Picasso96
