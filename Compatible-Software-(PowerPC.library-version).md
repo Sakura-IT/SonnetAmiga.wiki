@@ -85,7 +85,7 @@
 * Tornado 3d-lots of issues
 * FPSE games launch but lock up or have corrupted graphics in Interpretive mode, needs BE modes which work with some glitches.  Compiler mode working in 203b.  Syndicate Wars appears to be running well (no graphics or speed problems) in Compiler mode.
 * Hollywood applications are pretty slow, tested with Fairies Screensaver and Fullscreen Alarm Clock
-* OpenBOR WarpOS works just very slow to launch since it ignores extracted pak file and extracts from pak as it is loading
+* BOR WarpOS works just very slow to launch since it ignores extracted pak file and extracts from pak as it is loading
 
 ## Not working (yet)
 * Orbit in SW mode (StormMesa) not working with new version
