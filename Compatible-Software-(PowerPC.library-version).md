@@ -41,7 +41,7 @@
 * Doggy
 * AMP2 runs well, still unknown whether plugins work
 * Payback - Slows down to 603e speed due to audio hardware banging.
-* Freespace The Great War (do cinematics work?)
+* Freespace The Great War (including cinematic)
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
 * WarpSNES (only use Paula 8-bit DMA)
 * AmiGenerator runs near perfect (with 1MB of L2 cache) with args: rate 22050 frameskip 2 simple
