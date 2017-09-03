@@ -2,6 +2,7 @@
 
 ## End-user documentation
 
+* [[First Time Installation Guide|Sonnet-first-time-installation-guide]] 
 * [[SonnetAmiga and MMU library|SonnetAmiga-and-MMU-library]]
 * [[Example of Known Working Settings and Libraries|Good-Config]]
 
