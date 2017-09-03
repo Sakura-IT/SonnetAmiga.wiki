@@ -14,13 +14,13 @@ It is important to get each of these steps working fully first before moving ont
 
 # 1. Ensure you have the right hardware and software
 
-The main wiki page lists the current hardware requirements, but in short you need an A3000(T) or A4000(T) with a 3v Mediator, a supported graphics card and a working Sonnet 7200 (test in a Mac first).  
+The main wiki page lists the current hardware requirements, but in short you need an A3000(T) or A4000(T) with a 3v Mediator (or a Sonnet modified for 5V), a supported graphics card and a working Sonnet 7200 (test in a Mac first).  
 
 NB the Mediator 1200TX is not supported.
 
 Crucially, you also need memory to mount on the Sonnet itself because it cannot make efficient use of the Amiga's own memory and this must be 2k refresh RAM (4k and 8k are not supported), which also limits the effective size of DIMMs to 64Mb max each.
 
-Amiga 68k accelerators are supported and users have successfully run Sonnets alongside Cyberstorms and Apollo 4060s.
+Amiga 68k accelerators are supported and users have successfully run Sonnets alongside Cyberstorms, Warpengines, A3640s, and Apollo 4060s.
 
 Check that your power supply is working well.  Adding a graphics card and a Sonnet will load the power supply further and could cause spurious faults.
 
