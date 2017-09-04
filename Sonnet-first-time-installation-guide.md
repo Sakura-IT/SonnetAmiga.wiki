@@ -58,7 +58,7 @@ Master: closed
 Config: open or closed, supports either
 
 Turn on the Amiga and run `pciinfo` at the CLI from the Mediator CD.  It should show one entry in the list like the following (the PCI device number, memspace etc will depend on your exact configuration):
-
+```
 Pci Device 2:   
 VendorID: $1057   
 VendorName: Motorola   
@@ -70,8 +70,11 @@ InterruptPin: 3
 SubsystemVendorID: $0   
 SubsystemID: $0   
 MemSpace1: $44100000 - $44100fff
-
+```
 If you can't see an entry in the list for the MPC107 PCI Bridge etc then your set up is not right.  Check all the steps above until you can see this output from `pciinfo`.
+
+You can obtain latest development build of SonnetAmiga from:
+https://sonnet.uguu.waw.pl/jenkins/job/sonnetamiga/
 
 Next copy the following files from the Sonnet lha archive:  
 
@@ -99,7 +102,7 @@ The InitPPC command has a lot to do and it can take a few seconds to complete.  
 `GetInfo`
 
 If all is working correctly, this will return diagnostic information about your Sonnet such as the clock speed and cache RAM size.  I get the following:
-
+```
 CPU:                   PPC 750   (PVR = 00088300)  
 CPU clock:             400.000000 MHz  
 Bus clock:             66.666666 MHz  
@@ -115,7 +118,7 @@ L2 State:              COPY-BACK
 L2 Size:               512 KBytes  
 FPU Align Emulation:   0 times  
 DSI Emulation:         0 times  
-
+```
 If you have successfully got this far, congratulations! because your Sonnet set up is basically working.
 
 Now amend your startup-sequence (`ed s:startup-sequence`) to add `InitPPC `at any point after `loadmondrvs` and before the datatypes are loaded to initiate the Sonnet whenever you boot  to Workbench.
@@ -125,7 +128,7 @@ To check the Sonnet further you can run the following tests:
 `Bogomips` from the Sonnet archive.  I get around 800 Bogomips on a 400 MHz Sonnet with 512KB cache.  
 `CyberPi` and `CyberMand` which are both PPC demos from the WarpUP archive/demos directory.  Do NOT run the installer or install WarpOS, however.
 
-Hedeon also recommends installing proper memory management software, although it is not strictly necessary.  This comes from Thor's MMULib suite of software (available on Aminet) and there is a separate Wiki page with installation instructions.
+[@dvdboon](http://github.com/dvdboon) also recommends installing proper memory management software, although it is not strictly necessary. This comes from Thor's MMULib suite of software (available on Aminet), see [[SonnetAmiga and MMU]] for more information.
 
 # 4. Installing Warp3D
 
@@ -148,7 +151,7 @@ The final setting depends on your system configuration. First, enter:
 `pciinfo`
 
 Find in the output the entry for your graphics card.  Mine is:
-
+```
 Pci Device 1:  
    VendorID: $121a  
    VendorName: 3dfx Interactive Inc  
@@ -163,7 +166,7 @@ Pci Device 1:
    MemSpace1: $42000000 - $43ffffff  
    IOSpace2: $60c06000 - $60c060ff  
    RomSpace: $44000000 - $4400ffff  
-
+```
 The important number here is the start of MemSpace1.  In my case, the figure is $42000000 but yours will likely be different.  So on my system I set the environment variable as follows:
 
 `Setenv PowerPC/gfxaddr $42000000`  
@@ -190,6 +193,6 @@ Finally, run "Gears_PPC" from the Warp3D demos.  This is a check your Sonnet is 
 
 That completes the basic set up of the Sonnet with Warp3D.  There's a lot more to tweak to get some of the more complex programs/games working but that's outside the scope of this basic install guide.
 
-If you get really stuck after following these instructions carefully, ask on the English Amiga Board thread for Sonnet 7200 PCI programming.
+If you get really stuck after following these instructions carefully, ask on the [English Amiga Board thread: Sonnet 7200 PCI programming](http://eab.abime.net/showthread.php?t=76633) or create issue here on GitHub, describing your problem.
 
 -Wrangler
