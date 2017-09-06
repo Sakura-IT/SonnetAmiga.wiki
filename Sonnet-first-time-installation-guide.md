@@ -92,7 +92,7 @@ Warm reboot your Amiga and boot without a startup-sqeuence.  When you get to the
 
 This will get a minimum level of the OS going.  Now enter:
 
-`Run >NIL: <NIL: C:InitPPC`
+`C:InitPPC`
 
 This command initiates the Sonnet via the special powerpc.library.  
 
