@@ -92,7 +92,7 @@ Warm reboot your Amiga and boot without a startup-sqeuence.  When you get to the
 
 This will get a minimum level of the OS going.  Now enter:
 
-`InitPPC`
+`Run >NIL: <NIL: C:InitPPC`
 
 This command initiates the Sonnet via the special powerpc.library.  
 
@@ -122,7 +122,7 @@ DSI Emulation:         0 times
 ```
 If you have successfully got this far, congratulations! because your Sonnet set up is basically working.
 
-Now amend your startup-sequence (`ed s:startup-sequence`) to add `InitPPC `at any point after `loadmondrvs` and before the datatypes are loaded to initiate the Sonnet whenever you boot  to Workbench.
+Now amend your startup-sequence (`ed s:startup-sequence`) to add `Run >NIL: <NIL: C:InitPPC `at any point after `loadmondrvs` and before the datatypes are loaded to initiate the Sonnet whenever you boot  to Workbench.
 
 There are various environment variables that the Sonnet library supports that are completely different to the WarpOS environment variables.  None need to be set for a basic installation but they are described elsewhere on this wiki.
 
