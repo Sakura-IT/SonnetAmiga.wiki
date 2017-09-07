@@ -56,7 +56,7 @@ Ensure that the hardware jumpers on your Mediator are set correctly.  Only the f
 
 Winsize: closed  
 Master: closed  
-Config: open or closed, supports either
+Config: open or closed based on your hardware but the library supports either (eg ZorRAM, BigRAMPlus and FastATA all require config closed)
 
 Turn on the Amiga and run `pciinfo` at the CLI from the Mediator CD.  It should show one entry in the list like the following (the PCI device number, memspace etc will depend on your exact configuration):
 ```
@@ -167,6 +167,7 @@ If you get really stuck after following these instructions carefully, ask on the
 
 # 5. Additional notes
 
+### Initialisation on demand
 Some users don't want the Sonnet to be initialised on every boot but only on demand.  To do this requires keeping the library outside of Libs: (say in foo:) and only moving it to Libs: when required.  There are a couple of steps:
 
 First, remove `InitPPC` from your startup-sequence.  Also add the following near the start of your startup-sequence to remove the library from Libs: before anything (eg datatypes) calls the library:
@@ -180,5 +181,8 @@ Copy foo:powerpc.library libs:
 InitPPC
 ```
 Then running this script will manually start the Sonnet.
+
+### BoingBag 4 and A4000
+BB4 incorrectly installs `card.resource` on A4000s, which causes various problems including with the Sonnet.  If you install BB4, edit your startup-sequence and remove the reference to `DEVS:card.resource` in the `LoadResident` line near the start.
 
 -Wrangler
