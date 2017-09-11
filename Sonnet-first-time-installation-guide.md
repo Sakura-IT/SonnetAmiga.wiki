@@ -185,4 +185,7 @@ Then running this script will manually start the Sonnet.
 ### BoingBag 4 and A4000
 BB4 incorrectly installs `card.resource` on A4000s, which causes various problems including with the Sonnet.  If you install BB4, edit your startup-sequence and remove the reference to `DEVS:card.resource` in the `LoadResident` line near the start.
 
+### AHI settings
+The recommended settings for AHI are to set Music and Unit 0 to Paula 8-bit DMA, and (eg for AmigaAMP) to set Unit 1 to a Stereo++ mode.
+
 -Wrangler
