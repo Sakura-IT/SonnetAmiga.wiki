@@ -14,7 +14,7 @@
 * AFlops
 * QuakeGL  
 * Quake II Cowcat version
-* Quake II Hyperion version works with mods
+* Quake II Hyperion version also works with some mods from Aminet
 * wosdb
 * FlashMandelWOS
 * lha_wos
