@@ -72,6 +72,7 @@
 * Vmac old, slow, buggy and only supports AGA (working as intended)
 * TrueReality (Nintendo64 emulator) - Mario64 works fine and looks good in high resolutions as 1024x768
 * BOR WarpOS Aminet version
+* Candy Factory Pro v1.54 Uses ppc.library Amiga Native Screen only.  Only supports 320x256 images (WTF?)
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
