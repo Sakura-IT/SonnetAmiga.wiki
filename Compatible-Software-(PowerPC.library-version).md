@@ -36,10 +36,11 @@
 * RippleWOS
 * vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
 * Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
+* Heretic.efl (PowerUp version works with PUP emulation library under WOS). Faster than WOS heretic port, Blinera nad HiColor works fine (16bit PC on Voodoo).
 * Crossfire II demo
 * Crossfire II full (seems to work with FM801 PCI audio OK)
 * Doggy
-* AMP2 runs well, still unknown whether plugins work
+* AMP2 runs well, still unknown whether plugins work (DivX_3 works fine in AMP2 BETA- faster than FroggerNG, DVD works but sometime sound little crackling)
 * Payback - Slows down to 603e speed due to audio hardware banging.
 * Freespace The Great War (including cinematic)
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
@@ -73,6 +74,9 @@
 * TrueReality (Nintendo64 emulator) - Mario64 works fine and looks good in high resolutions as 1024x768
 * BOR WarpOS Aminet version
 * Candy Factory Demo v1.54 Uses ppc.library Amiga Native Screen only.  Only supports 320x256 images
+* SULACO (by ENCORE- Amiga Demo WOS/WArp3D) works perfectly and really fast!
+* By Night (by ENCORE- Amiga Demo WOS/Warp3D) works perfectly and really fast!
+* Third Eye Conqueror (by Madwizards- Amiga Demo WOS/Warp3D)
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
