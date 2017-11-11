@@ -35,3 +35,5 @@ Towards PCI Slot
 Tab. 3.3V
 
 ![Picture of 3.3V regulator installed](http://i.imgur.com/FLLjX1o.png)
+
+![Side view of 3.3V regulator installed](https://i.imgur.com/nIQhbn1.jpg)
