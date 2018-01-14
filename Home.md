@@ -32,6 +32,6 @@
 
 * [[Component reference|Signal-Component-Reference]]
 
-## End-user documentation
+## Future
 
 * [[Other Things|Other Things]]
