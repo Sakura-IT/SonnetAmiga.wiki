@@ -34,4 +34,4 @@
 
 ## Future
 
-* [[Other Things|Rapture]]
+* [[Rapture|Other Things]]
