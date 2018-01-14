@@ -8,4 +8,4 @@ It also has a serial port, apparently.
 
 From initial testing it seems to consume somewhere between 5-10W more power than a Sonnet.
 
-Altivec is in theory supported by the library, actual usability is yet to be determined.
+Altivec is in theory supported by the library, actual functionality is yet to be determined.
