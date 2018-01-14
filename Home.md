@@ -31,3 +31,7 @@
 * [[Sonnet CPU and MPC107 Clocks|Sonnet-Hardware-Clocks]]
 
 * [[Component reference|Signal-Component-Reference]]
+
+## End-user documentation
+
+* [[Other Things|Other Things]]
