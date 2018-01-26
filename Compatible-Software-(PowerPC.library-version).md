@@ -36,7 +36,7 @@
 * RippleWOS
 * vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
 * Heretic hicolor mode doesn't work, requires 15 bpp mode (limitation of Voodoo 3)
-* Heretic.efl (PowerUp version works with PUP emulation library under WOS). Faster than WOS heretic port, Blinera nad HiColor works fine (16bit PC on Voodoo).
+* Heretic.elf (PowerUp version works with PUP emulation library under WOS). Faster than WOS heretic port. Bilinear and HiColor works fine (16bit PC on Voodoo).
 * Crossfire II demo
 * Crossfire II full (seems to work with FM801 PCI audio OK)
 * Doggy
