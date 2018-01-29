@@ -15,6 +15,8 @@ MorphOS SDK
 * Notes
 
 -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code
+
+
 /gg/os-includeppc should contain the WarpOS system includes (exec, sdl, etc)
 
 ###  VBCC WarpOS version
