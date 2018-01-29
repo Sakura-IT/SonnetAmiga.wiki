@@ -4,19 +4,19 @@
 -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code
 
 ### Hedeon's MorphOS cross compiler using GCC 4.4.5 and G++ 2.95.3 (.4 is working but considered beta)
-* Installation:
+**Installation:**
 
-Extract the MOS2WOS package to GG: 
+* Extract the MOS2WOS package to GG: 
 
-* Requirements
+**Requirements**
 
-MorphOS SDK
+* MorphOS SDK
 
-* Notes
+**Notes**
 
--warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code
+* -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code
 
 
-/gg/os-includeppc should contain the WarpOS system includes (exec, sdl, etc)
+* /gg/os-includeppc should contain the WarpOS system includes (exec, sdl, etc)
 
 ###  VBCC WarpOS version
