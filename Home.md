@@ -16,7 +16,7 @@
 
 * [[Building SonnetAmiga project from source|building-sonnetamiga]]
 
-* [[Building 3rd party software for Sonnet|Building software for Sonnet/Rapture]]
+* [[Building 3rd party software for Sonnet|Building software for Sonnet and Rapture]]
 
 ## Hardware documentation
 
