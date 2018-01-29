@@ -1,4 +1,4 @@
-##  There are three platforms to compile WarpOS software
+##  Platforms to compile WarpOS software
 
 ### Classic WarpOS GCC 2.95.3 available from Aminet
 -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code
