@@ -9,11 +9,11 @@
 * Extract the MOS2WOS package to GG: 
 * http://aminet.net/package/dev/gcc/gcc-mos2wos
 
-**Requirements**
+**Requirements:**
 
 * MorphOS SDK
 
-**Notes**
+**Notes:**
 
 * -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code
 
