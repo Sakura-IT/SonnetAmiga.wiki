@@ -168,19 +168,17 @@ If you get really stuck after following these instructions carefully, ask on the
 # 5. Additional notes
 
 ### Initialisation on demand
-Some users don't want the Sonnet to be initialised on every boot but only on demand.  To do this requires keeping the library outside of Libs: (say in foo:) and only moving it to Libs: when required.  There are a couple of steps:
+Some users don't want the Sonnet to be initialised on every boot but only on demand.  To do this requires keeping the library outside of Libs: There are a couple of steps:
 
-First, remove `InitPPC` from your startup-sequence.  Also add the following near the start of your startup-sequence to remove the library from Libs: before anything (eg datatypes) calls the library:
-
-`delete libs:powerpc.library`
+First, remove `InitPPC` from your startup-sequence and remove `powerpc.library` from libs:.  Make a directory called libs:powerpc or sys:powerpc or something to your liking. Move the powerpc.library inside this folder. 
 
 The second step is to write a small script to manually start the library, eg:
 
 ```
-Copy foo:powerpc.library libs:
+Assign sys:powerpc libs: ADD
 InitPPC
 ```
-Then running this script will manually start the Sonnet.
+Where `sys:powerpc` is where you moved the powerpc.library to. Then running this script will manually start the Sonnet. Don't forget to set the `s` protection bit of the script. InitPPC needs to reside in C: for this to work.
 
 ### BoingBag 4 and A4000
 BB4 incorrectly installs `card.resource` on A4000s, which causes various problems including with the Sonnet.  If you install BB4, edit your startup-sequence and remove the reference to `DEVS:card.resource` in the `LoadResident` line near the start.
