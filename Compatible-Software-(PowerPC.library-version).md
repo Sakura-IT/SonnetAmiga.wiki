@@ -80,7 +80,7 @@
 * OpenBOR WOS
 * Bermuda Syndrome
 * Reminiscence port of Flashback engine
-* Dosbox 0.72
+* Dosbox 0.72 Loses audio sync after somewhere after 1250-2000 cycles only good for some 2d games
 * Mini Metal Slug
 * Exult
 
