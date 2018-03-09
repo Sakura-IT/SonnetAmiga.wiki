@@ -77,6 +77,12 @@
 * SULACO (by ENCORE- Amiga Demo WOS/WArp3D) works perfectly and really fast!
 * By Night (by ENCORE- Amiga Demo WOS/Warp3D) works perfectly and really fast!
 * Third Eye Conqueror (by Madwizards- Amiga Demo WOS/Warp3D)
+* OpenBOR WOS
+* Bermuda Syndrome
+* Reminiscence port of Flashback engine
+* Dosbox 0.72
+* Mini Metal Slug
+* Exult
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
