@@ -3,7 +3,15 @@
 ## Working
 
 * Quake 3 From the Amazing Cowcat
-* Hexen 2 GL Version from the Great Cowcat
+* Hexen 2 GL
+* QuakeGL  
+* Quake II Cowcat version
+* Quake II Hyperion version also works with some mods from Aminet
+* WipeOut2097 Demo
+* Wipeout2097 Full
+* (Blitz)GlQuake Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
+* Heretic II Demo
+* Heretic II Full
 * Cybermand
 * CyberPi
 * Landscape
@@ -13,9 +21,6 @@
 * ShowInfo
 * AFinch
 * AFlops
-* QuakeGL  
-* Quake II Cowcat version
-* Quake II Hyperion version also works with some mods from Aminet
 * wosdb
 * FlashMandelWOS
 * lha_wos
@@ -28,11 +33,6 @@
 * Earth2140 Demo
 * Earth2140 Full
 * Warp3D-PPC
-* WipeOut2097 Demo
-* Wipeout2097 Full
-* (Blitz)GlQuake Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
-* Heretic II Demo
-* Heretic II Full
 * WarpSCUMM / WarpSDL (Tested with tentacle)
 * RippleWOS
 * vbcc suite (vasm/vbcc/vlink/vc/objdump/vcs)
