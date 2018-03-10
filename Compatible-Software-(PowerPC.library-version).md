@@ -2,6 +2,7 @@
 
 ## Working
 
+* Quake 3 From the Amazing Cowcat
 * Hexen 2 GL Version from the Great Cowcat
 * Cybermand
 * CyberPi
