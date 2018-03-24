@@ -186,4 +186,7 @@ BB4 incorrectly installs `card.resource` on A4000s, which causes various problem
 ### AHI settings
 The recommended settings for AHI are to set Music and Unit 0 to Paula 8-bit DMA, and (eg for AmigaAMP) to set Unit 1 to a Stereo++ mode.
 
+### Stack problems
+Stacks are abysmal small if they are kept at default size. Without any stack enlarging programs, you will experience crashes of notably tasks called WBL and Ramlib. It is recommended to install StackAttack2 from Aminet.
+
 -Wrangler
