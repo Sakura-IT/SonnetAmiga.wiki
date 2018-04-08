@@ -20,7 +20,10 @@ The power requirements of the Rapture card (via the 3.3v line) are greater than 
 Some users have found the system unstable even so.  In some cases this is down to poor 5V power distribution, particularly on an A4000D motherboard which only uses a single pin to pass all 5V power from the PSU to the motherboard.  It may be necessary to run supplemental 5V line(s) to your motherboard to ensure a stable 5V supply.
 
 ## Cooling
-A fan is needed (ideally mounted on the bridge card) to move air across the PowerPC's heatsink and keep it cool.
+A fan is needed (ideally mounted on the bridge card) to move air across the PowerPC's heatsink and keep it cool.  Additional cooling inside the case may also be needed.
+
+## Other
+There have been mixed results of using a PCI USB card alongside a Rapture.  Some users have found it makes the system unstable, so it may need to be removed.
 
 # Software
 The following minimum software versions are required for the Rapture to function:
