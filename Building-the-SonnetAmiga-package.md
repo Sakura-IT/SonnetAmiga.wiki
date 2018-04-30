@@ -6,7 +6,7 @@ Buliding the Sonnet `powerpc.library` and associated programs requires a special
 
 # Prerequisites
 
-* vasm - current source as of 2016-01-21 or newer.
+* vasm - current source as of 2018-04-30 or newer.
 * vlink - current source as of 2016-02-05 or newer.
 * GNU Make - any fairly new version will suffice.
 * AmigaOS 3.9 NDK - currently this requires some manual fixing, issue #6 and below.
