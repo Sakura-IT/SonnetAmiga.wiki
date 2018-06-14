@@ -21,7 +21,7 @@ NB the Mediator 1200TX is not supported.
 
 Crucially, you also need memory to mount on the Sonnet itself because it cannot make efficient use of the Amiga's own memory and this must be 2k refresh RAM (4k and 8k are not supported), which also limits the effective size of DIMMs to 64Mb max each.
 
-Amiga 68k accelerators are supported and users have successfully run Sonnets alongside Cyberstorms, Warpengines, A3640s, and Apollo 4060s.
+Amiga 68k accelerators are supported and users have successfully run Sonnets alongside Cyberstorms, Warpengines, A3640s, and Apollo 4060s.  At the time of writing, only '040 or '060 CPUs with MMUs are supported.
 
 Check that your power supply is working well.  Adding a graphics card and a Sonnet will load the power supply further and could cause spurious faults.
 
