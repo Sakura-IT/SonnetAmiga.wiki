@@ -37,4 +37,4 @@
 
 ## Future
 
-* [[Ragnarok|Nearly Supported]]
+* [[Ragnarok|Ragnarok]]
