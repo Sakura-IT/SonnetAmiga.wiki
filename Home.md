@@ -33,6 +33,8 @@
 
 * [[Component reference|Signal-Component-Reference]]
 
+* [[Rapture|Other Supported PowerPC Accelerators]]
+
 ## Future
 
-* [[Rapture|Other Things]]
+* [[Ragnarok|Nearly Supported]]
