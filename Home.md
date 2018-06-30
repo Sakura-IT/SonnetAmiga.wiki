@@ -33,7 +33,7 @@
 
 * [[Component reference|Signal-Component-Reference]]
 
-* [[Rapture|Other Supported PowerPC Accelerators]]
+* [[Rapture|Other Things]]
 
 ## Future
 
