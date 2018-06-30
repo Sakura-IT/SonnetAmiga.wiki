@@ -20,10 +20,13 @@
 
 * -woslibs will add all MOS2WOS included WarpOS static link libraries, including SDL, Zlib, etc in the correct linking order
 
+* /gg/ppc-amigaos/newlib/lib should contain the system includes (SDL, Zlib, etc)
+* /gg/os-includeppc should contain the AmigaOS includes (exec, dos, etc)
+
 ### GCC 2.95.3 - 4.x Support
 * -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code under GCC 2.95.3 or 4x
 
 
-* /gg/os-includeppc should contain the Amiga system includes (exec, dos, etc)
+* /gg/os-includeppc should contain the AmigaOS includes (exec, dos, etc)
 
 ###  VBCC WarpOS version
