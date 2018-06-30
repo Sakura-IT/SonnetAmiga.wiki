@@ -3,6 +3,7 @@ It is an off the shelf PMC card that has these specifications:
 * PowerPC G4 7410 450MHz
 * 256 MB of SDRAM
 * 1MB of L2 Cache
+* MPC107 PCI Bridge
 
 It also has a serial port, apparently.
 
