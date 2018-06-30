@@ -15,15 +15,15 @@
 
 **Notes:**
 
-# GCC 5.3+ Support
+### GCC 5.3+ Support
 * -specs=warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code under GCC 5.3 or 6.4
 
 * -woslibs will add all MOS2WOS included WarpOS static link libraries, including SDL, Zlib, etc in the correct linking order
 
-# GCC 2.95.3 - 4.x Support
+### GCC 2.95.3 - 4.x Support
 * -warpup when added to the GCC or G++ compiling command and linking command will produce WarpOS code under GCC 2.95.3 or 4x
 
 
-* /gg/os-includeppc should contain the WarpOS system includes (exec, sdl, etc)
+* /gg/os-includeppc should contain the Amiga system includes (exec, dos, etc)
 
 ###  VBCC WarpOS version
