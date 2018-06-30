@@ -1,5 +1,5 @@
 # Rapture-G4
-It is an off the shelf PMC card that has these specifications:
+Off the shelf PMC card that has these specifications:
 * PowerPC G4 7410 450MHz
 * 256 MB of SDRAM
 * 1MB of L2 Cache
