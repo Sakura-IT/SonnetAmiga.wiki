@@ -19,8 +19,8 @@ Another off the shelf PMC the PrPMC-800 that has these specifications as tested:
 * Harrier PCI Bridge
 
 Various configurations exist for the Sister of Rapture including:
-*  CPU PowerPC G3 750 or PowerPC G4 7410 
-*  128MB-512MB of VRAM
+*  PowerPC G3 750 or PowerPC G4 7410 
+*  128MB-512MB of SDRAM
 *  1MB-2MB L2 Cache
 *  Onboard Ethernet  (Unsupported and disabled)
 *  32MB-64MB of Flash Storage  (Unsupported and disabled)
