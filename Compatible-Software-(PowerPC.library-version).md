@@ -81,9 +81,10 @@
 * OpenBOR WOS
 * Bermuda Syndrome
 * Reminiscence port of Flashback engine
-* Dosbox 0.72 Loses audio sync after somewhere after 1250-2000 cycles only good for some 2d games
+* Dosbox 0.72 loses audio sync after somewhere after 1250-2000 cycles only good for some 2d games
 * Mini Metal Slug
 * Exult
+* Dosbox 0.74 various levels of performance based on PPC board installed.  Ragnarok will run as high as 6000 cycles without audio skipping
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
