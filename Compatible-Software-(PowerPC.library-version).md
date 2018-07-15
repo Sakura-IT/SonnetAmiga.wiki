@@ -2,7 +2,9 @@
 
 ## Working
 
-* Quake 3 From the Amazing Cowcat
+* Smokin' Guns by the Divine Cowcat
+* OpenArena
+* Quake 3 
 * Hexen 2 GL
 * QuakeGL  
 * Quake II Cowcat version
