@@ -2,7 +2,7 @@
 
 ## Working
 
-* Smokin' Guns by the Divine Cowcat
+* Smokin' Guns 1.0 (Q3 Total converision) by the Divine Cowcat
 * OpenArena
 * Quake 3 
 * Hexen 2 GL
