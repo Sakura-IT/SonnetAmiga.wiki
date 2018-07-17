@@ -26,6 +26,20 @@ Fill this out and paste into email or forum post that the team is present on.
 *  Did the Sonnet Exception Window Pop Up?:  _Save this information, you can highlight this text and Copy+Paste into Editpad and save it_
 *  What options were used to launch the application:  _-rate=48000 -eightbit -frameskip=1_
 
+### Submitting a crash report
+You will need the following:
+Filex or some other utility to grab Memory contents
+Some Editor, Ed or Editpad are acceptable
+Process:
+1. Application crash popping up Sonnet Exception Window
+2. Highlight text in Sonnet Exception Window and LAmiga+C to Copy
+3. Paste Contents in your text editor and save somewhere
+4. Look at the address of SRR0: in the Sonnet Exception Window.
+5. Open Filex, in the Project pull down Menu Select Grab Memory.  Enter the address of SRR0: **Plus and Minus 1000** _For Example, SRR0: Reads 70708E88, you would enter 7070**7**E88 and 7070**9**E88.  You should now have 8KB of Hex in your window.
+6. In Filex open the project menu and select Save as, put this someplace where pathing to it will be easy with the value of SRR0: _ex. Save as RAM: 70708E88-Q3crash.  
+7. VDAPPC is included in the Sonnetlib distribution, we'll assume you put it in C:  Open a CLI window and enter:  vdappc RAM:70708E88-Q3crash.bin >RAM:70708E88-q3crash.txt **Note:vdappc requires explicit paths, if you do not specify RAM: it will try to disasemble the contents of your current directory resulting in a gigantic file which will use all memory until it crashes**
+8. You should now have three files you've created, the Sonnet Exception, the dump from FileX and the disassembly from vdappc.  Post/Email/Fax/Print and mail via certified letter to Hedeon. 
+
 
 ### Other Variables
 Highlight Feelings this error made you feel:
@@ -37,5 +51,11 @@ Highlight Feelings this error made you feel:
 * Happiness
 * Sadness
 * Delight
-* Melancholy
+* Melancholia
 * Hopelessness
+* Doubt
+* Xenophobia
+* Paranoia
+* Motion Sickness
+* Combativeness
+* Lust
