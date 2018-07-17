@@ -59,6 +59,7 @@ Highlight Feelings this error made you feel:
 * Motion Sickness
 * Combativeness
 * Lust
+
 Which Vala or Maia to you feel most aligned with:
 * Manwë
 * Ulmo
