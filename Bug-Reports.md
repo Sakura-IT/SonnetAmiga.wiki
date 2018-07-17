@@ -73,6 +73,7 @@ Which Vala or Maia to you feel most aligned with:
 * Aulë
 * Olórin
 * (Other Please State)
+
 What is the outside temperature of the building the Amiga is operating in:
 
 What is the room temperature of the building the Amiga is operating in (if outside use above number):
