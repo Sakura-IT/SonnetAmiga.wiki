@@ -28,8 +28,11 @@ Fill this out and paste into email or forum post that the team is present on.
 
 ### Submitting a crash report
 You will need the following:
+
 Filex or some other utility to grab Memory contents
+
 Some Editor, Ed or Editpad are acceptable
+
 Process:
 1. Application crash popping up Sonnet Exception Window
 2. Highlight text in Sonnet Exception Window and LAmiga+C to Copy
