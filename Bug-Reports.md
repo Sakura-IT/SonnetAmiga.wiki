@@ -15,4 +15,10 @@ Fill this out and paste into email or forum post that the team is present on.
 * Operating System with additional patch info:  _AmigaOS 3.9 with BB2 plus a bunch of random libraries loaded via Loadmodule_
 * Kickstart Version:  _2.0 with 1.3KS elements hacked to look exactly like 1.3 plus SCSI.device 45.45_
 * HDD: _40GB SCSI connected to Rapidfire_  _You do not need to inventory all HDDs in system, just boot and assume applications are loading from this one_
+* PowerPC Card with RAM (if configurable):  _Sonnet 400-1M/384, 3x128MB 8K Refresh DIMMS, L2 Replaced with 300MHz Div2_
+### Error Section
+*  Which application threw the error:  _System froze when running _InitPPC_
+*  When did the error occur:  _When I took the Wizard's Key and climb on the Pegasus and it plays Bach's Fugue in OGG format_
+
+
 
