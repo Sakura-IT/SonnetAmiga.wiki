@@ -10,7 +10,7 @@ Reporting bugs is divided in two sections but assume you need to troubleshoot bo
 Fill this out and paste into email or forum post that the team is present on.
 
 * System Configuration (short):  _A5000 Cortex-A8 1GB with PCIe Mediator MK-IX, Brombulator Accelerator, MSATA HDD on Motherboard_
-* Accelerator including CPU, Speed, Options:  _Cyberstorm MK-1 060-50MHz with no RAM or SCSI onboard_
+* Accelerator including CPU, Speed, Options and 040/060.library:  _Cyberstorm MK-1 060-50MHz with no RAM or SCSI onboard_ w/Ralph Babel's 68060.library
 * Power Supply:  _Original Stock AT Power Supply from 1993_
 * Operating System with additional patch info:  _AmigaOS 3.9 with BB2 plus a bunch of random libraries loaded via Loadmodule_
 * Kickstart Version:  _2.0 with 1.3KS elements hacked to look exactly like 1.3 plus SCSI.device 45.45_
