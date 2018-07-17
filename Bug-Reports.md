@@ -15,7 +15,7 @@ Fill this out and paste into email or forum post that the team is present on.
 * Power Supply:  _Original Stock AT Power Supply from 1993_
 * Operating System with additional patch info:  _AmigaOS 3.9 with BB2 plus a bunch of random libraries loaded via Loadmodule_
 * Kickstart Version:  _2.0 with 1.3KS elements hacked to look exactly like 1.3 plus SCSI.device 45.45_
-* HDD: _40GB SCSI connected to Rapidfire_  _You do not need to inventory all HDDs in system, just boot and we assume applications are loading from this one_
+* HDD and controller: _40GB SCSI connected to Rapidfire_  _You do not need to inventory all HDDs in system, just boot and we assume applications are loading from this one_
 * PowerPC Card with RAM (if configurable):  _Sonnet 400-1M/384, 3x128MB 8K Refresh DIMMS, L2 Replaced with 300MHz Div2_
 * Picasso96 version:  _2.1 from Aminet_  _Also include settings from ENVARC:Picasso96/ and Tooltypes from Devs:Monitors/Your_Video_Driver_
 * Mediator settings:  _PCI.Library version 13.3 beta_  _Also include settings from ENVARC:Mediator_
