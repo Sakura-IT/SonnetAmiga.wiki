@@ -34,7 +34,7 @@
 
 * [[Component reference|Signal-Component-Reference]]
 
-* [[Rapture|Other Things]]
+* [[Rapture and Apocalypse|Other Things]]
 
 ## Future
 
