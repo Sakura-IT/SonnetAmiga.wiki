@@ -11,7 +11,7 @@ From initial testing it seems to consume somewhere between 5-10W more power than
 
 Altivec is in theory supported by the library, actual functionality is yet to be determined.
 
-## Sister of Rapture
+## Apocalypse
 Another off the shelf PMC the PrPMC-800 that has these specifications as tested: 
 * PowerPC G4 7410 450Mhz
 * 256 MB of SDRAM
