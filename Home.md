@@ -36,7 +36,8 @@
 
 * [[Rapture and Apocalypse|Other Things]]
 
+* [[Ragnarok|Ragnarok]]
+
 ## Future
 
-* [[Ragnarok|Ragnarok]]
 * [[LittleWeenie|LittleWeenie]]
