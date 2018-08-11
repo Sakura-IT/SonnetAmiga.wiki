@@ -5,5 +5,5 @@ This is a new board under development, the Killer NIC.
 * 64MB of DDR RAM
 * 66MHz PCI bus and 266MHz internal bus
 
-Initial benchmarks show it to be approximately as fast as the Sonnet 400Mhz.  
+Initial benchmarks show it to be somewhere between the speed of the Sonnet at 400MHz-500MHz.  
  
