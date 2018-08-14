@@ -48,7 +48,7 @@
 * Freespace The Great War (including cinematic)
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
 * WarpSNES (only use Paula 8-bit DMA)
-* AmiGenerator runs near perfect (with 1MB of L2 cache) with args: rate 22050 frameskip 2 simple
+* AmiGenerator runs near perfect (with 1MB of L2 cache) with args: frameskip 2 fragments 10 latency 10 freq 22050 simple (faster cards will run with simple off)
 * Mame Amidog version runs well tested TMNT and Simpsons beat-em-ups, rate 22050 frameskip 1 or 2
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
