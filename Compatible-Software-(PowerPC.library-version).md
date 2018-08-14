@@ -53,7 +53,7 @@
 * NeoMame Amidog version runs well with Neo Geo games with rate 22050 frameskip 2
 * WarpDT WarpJPEG WarpPNG (Sonnet needs to be initialized within the startup-sequence for this)
 * Nightlong PPC version (Needs screen promotion to 16-bit BE on Voodoo)
-* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter, AvP, etc http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable and -blitppc for good speed in later games.  WarpMess works but is slow running Genesis.
+* Warp Emulation Suite (aka WES) WarpMame and WarpNeo Mame run well since 183 with args -blitppc -sr 22050 tested with D&D ToD, D&D SoM, Xmen Vs Street Fighter, AvP, etc http://caesar.logiqx.com/php/emulator.php?id=warpmame, requires speedhack executable or DisL2Flush=1 and -blitppc for good speed in later games.  WarpMess works but is slow running Genesis.
 * ADoomPPC (Doom I & II WADs)
 * Apdf with ppc.library plugin, fixed in 185
 * WarpHexen runs at 320x200, doesn't allow higher resolutions
@@ -87,6 +87,7 @@
 * Mini Metal Slug
 * Exult
 * Dosbox 0.74 various levels of performance based on PPC board installed and configuration options.  Ragnarok will run as high as 6000 cycles without audio skipping depending on application.
+* ScummVM WOS 1.8.1  COMI runs with some stuttering, MT-32 emulation is slow.  
 
 ## Partly working
 * FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
