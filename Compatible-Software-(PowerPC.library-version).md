@@ -44,6 +44,7 @@
 * Crossfire II full (seems to work with FM801 PCI audio OK)
 * Doggy
 * AMP2 runs well, still unknown whether plugins work (DivX_3 works fine in AMP2 BETA- faster than FroggerNG, DVD works but sometime sound little crackling)
+* FroggerNG - 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
 * Payback - Slows down to 603e speed due to audio hardware banging.
 * Freespace The Great War (including cinematic)
 * ScummVM WOS 0.7.1 - Tested with DOTT, Full Throttle, The Dig. COMI is not playable (yet) due to stuttering.  (Seems to work with FM801 PCI Audio OK)
@@ -90,7 +91,6 @@
 * ScummVM WOS 1.8.1  COMI runs with some stuttering, MT-32 emulation is slow.  
 
 ## Partly working
-* FroggerNG - Is slow when Audio is on, 512x384@16bpp DivX plays well, 640x480@16bpp MPEG-2 with MP2 Audio plays well
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
 * GLTron has black boxes around text and pull down menus at the top of the screen are not visible.  Playable. (StormMesa)
