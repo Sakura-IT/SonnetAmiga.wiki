@@ -4,7 +4,8 @@ This is a new board under development, the Killer NIC.
 * MPC8343E running at 400MHz on the M1 model and 333MHz on the K1 model.  **Only M1 model tested so far**
 * 64MB of DDR RAM
 * 66MHz PCI bus and 266MHz internal bus
-* Requires a 3.3V Mediator
+* Requires a 3.3V Mediator though the card can be modified for 5V only Mediators.
+* Requires 13.6 version of the pci.library
 
 Initial benchmarks show it to be somewhere between a 400-500MHz Sonnet. 
  
