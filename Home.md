@@ -41,4 +41,4 @@
 ## Future
 
 * [[LittleWeenie|LittleWeenie]]
-* [[LittleWeenie5V|LittleWeenie5V]]
+* [[Modifying the LittleWeenie for 5V only systems|LittleWeenie5V]]
