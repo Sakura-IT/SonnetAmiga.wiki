@@ -41,3 +41,4 @@
 ## Future
 
 * [[LittleWeenie|LittleWeenie]]
+* [[LittleWeenie5V|LittleWeenie5V]]
