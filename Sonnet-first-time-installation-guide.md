@@ -181,7 +181,7 @@ InitPPC
 Where `sys:powerpc` is where you moved the `powerpc.library` to. Then running this script will manually start the Sonnet. Don't forget to set the `s protection bit` of the script. `InitPPC` needs to reside in `C:` for this to work.
 
 ### BoingBag 4 and A4000
-BB4 incorrectly installs `card.resource` on A4000s, which causes various problems including with the Sonnet.  If you install BB4, edit your startup-sequence and remove the reference to `DEVS:card.resource` in the `LoadResident` line near the start.
+Old versions of BB4 incorrectly installed `card.resource` on A4000s, which causes various problems including with the Sonnet.  If you install BB4, edit your startup-sequence and remove the reference to `DEVS:card.resource` in the `LoadResident` line near the start.
 
 ### AHI settings
 The recommended settings for AHI are to set Music and Unit 0 to Paula 8-bit DMA, and (eg for AmigaAMP) to set Unit 1 to a Stereo++ mode.
