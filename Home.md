@@ -38,7 +38,8 @@
 
 * [[Ragnarok|Ragnarok]]
 
-## Future
-
 * [[LittleWeenie|LittleWeenie]]
+
 * [[Modifying the LittleWeenie for 5V only systems|LittleWeenie5V]]
+
+## Future
