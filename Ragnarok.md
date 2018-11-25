@@ -1,6 +1,6 @@
 ## Ragnarok
 
-The latest supported card is the Ragnarok.  This is supported but it is currently working and is stable.
+The latest supported card is the Ragnarok.  This is semi-supported but it is currently working and is stable.
 Specs as tested:
 * PowerPC 750FX@800MHz with 512KB L2 Cache on-die
 * 512MB of SDRAM as of release 402, 384MB used.
