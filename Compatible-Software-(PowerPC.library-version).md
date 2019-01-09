@@ -2,6 +2,7 @@
 
 ## Working
 
+* ScummVM 2.1 by Hedeon
 * Smokin' Guns 1.0 (Q3 Total converision) by the Divine Cowcat
 * OpenArena
 * Quake 3 
@@ -89,6 +90,8 @@
 * Exult
 * Dosbox 0.74 various levels of performance based on PPC board installed and configuration options.  Ragnarok will run as high as 6000 cycles without audio skipping depending on application.
 * ScummVM WOS 1.8.1  COMI runs with some stuttering, MT-32 emulation is slow.  
+* DGen 1.31 Runs well on Sonnet/1M and faster.  Does not run well on K1.
+* PrBoom
 
 ## Partly working
 * StormMesa - CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
