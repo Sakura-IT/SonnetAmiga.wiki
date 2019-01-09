@@ -3,7 +3,8 @@
 ## Working
 
 * ScummVM 2.1 by Hedeon
-* Smokin' Guns 1.0 (Q3 Total converision) by the Divine Cowcat
+* RTCW by the Great Cowcat
+* Smokin' Guns 1.0 (Q3 Total converision)
 * OpenArena
 * Quake 3 
 * Hexen 2 GL
