@@ -11,6 +11,7 @@
 * QuakeGL  
 * Quake II Cowcat version
 * Quake II Hyperion version also works with some mods from Aminet
+* Stratagus by Wrangler, Bos Wars and Warcraft 2 tested
 * WipeOut2097 Demo
 * Wipeout2097 Full
 * (Blitz)GlQuake Cowcat's 5.08 version recommended (-ahi option) Since 192+ more mods supported (e.g. Q1Arena)
