@@ -3,7 +3,7 @@
 ## Working
 
 * ScummVM 2.1 by Hedeon More demanding games like COMI run much better by compressing to OGG format.  (add suggested bitrate/mixing rate?)
-* Return to Caste Wolfenstein by the Great Cowcat
+* Return to Castle Wolfenstein by the Great Cowcat
 * Smokin' Guns 1.0 (Q3 Total converision)
 * OpenArena
 * Quake 3 
