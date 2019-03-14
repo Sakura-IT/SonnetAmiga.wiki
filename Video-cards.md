@@ -24,6 +24,7 @@ Voodoo 3 PCI 2000/3000
 * The Voodoo 3-2000 runs at 143MHz and the Voodoo 3-3000 runs at 167MHz.  The Voodoo 3-2000 can be overclocked to 3000 speed, but extra caution will need to be exercised as the Voodoo 3 2000 has a smaller heatsink.
 * SGRAM version of Voodoo 3-2000 usually can overclock to 3000 speed without any risk as long as the GPU heatsink is sized appropriately
 * 5V Native card, will work on 5V or 3.3V enabled slots
+* 16MB of Video RAM is standard though I have heard or imagined 8MB versions exist.
 
 **Voodoo 4-4500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
@@ -32,6 +33,7 @@ Voodoo 3 PCI 2000/3000
 * Might be able to be upgraded to 64MB of VRAM.  As the extra space is already allocated this might not change anything.  (this needs verification)
 * The clock speed is equivalent to a Voodoo 3-3000
 * 5V Native card, will work on 5V or 3.3V enabled slots
+* 32MB of Video RAM is standard
 
 **Voodoo 5-5500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
@@ -39,6 +41,7 @@ Voodoo 3 PCI 2000/3000
 * The Voodoo 5 uses 128MB of address space which only allows 128MB of PPC Memory.  The one exception is the Apocalypse which can use up to 192MB PPC memory in combination with the Voodoo 4.  
 * Only one of the two GPUs is active on the driver, so the second GPU does nothing other than generate heat
 * 5V Native card, will work on 5V or 3.3V enabled slots
+* 64MB of Video RAM is standard, extra 64MB of Video RAM on second GPU is not supported or available.
 
 **Radeon 9200 series**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
@@ -48,5 +51,10 @@ Voodoo 3 PCI 2000/3000
 * DVI Support
 * Can drive the highest bit depth and resolution modes
 * 5V/3.3V concerns:  Some Radeon 9200 cards operate on 5V-only Mediators.  Some Radeon 9200 cards are 3.3V-only and will either require a "Black" Mediator edition with support for 3.3V PCI cards or require modification.
+* Either 64, 128 or 256MB of Video RAM is available depending on card
 
+**Permedia**
+* 8MB Max VRAM
 
+**S3 Virge/Trio**
+* 4MB Max VRAM
