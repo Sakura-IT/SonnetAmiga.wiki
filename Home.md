@@ -7,6 +7,7 @@
 * [[Example of Known Working Settings and Libraries|Good-Config]]
 * [[Installing a Rapture card|Installing-a-Rapture-card]]
 * [[Bug Reports|Bug-Reports]]
+* [[Video Cards|Video-cards]]
 
 ## Compatibility with existing software
 
