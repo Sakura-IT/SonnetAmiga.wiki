@@ -1,5 +1,5 @@
 # Compatible and recommended video cards for the Sonnetlib
-# **This page is a work in progress and has not been fully fact checked yet**
+## **This page is a work in progress and has not been fully fact checked yet**
 The Sonnetlib in combination with any MPC107 PCI Bridge requires PCIDMA space on a Mediator Video card.  
 **Cards which require PCIDMA space**
 * Sonnet Crescendo G3/G3 
@@ -29,8 +29,17 @@ Voodoo 3 PCI 2000/3000
 * Might be able to be upgraded to 64MB of VRAM.  As the extra space is already allocated this might not change anything.  (this needs verification)
 * The clock speed is equivalent to a Voodoo 3-3000
 
-**Voodoo 5-5500*
+**Voodoo 5-5500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * Warp3D Support
 * The Voodoo 5 uses 128MB of address space which only allows 128MB of PPC Memory.  The one exception is the Apocalypse which can use up to 192MB PPC memory in combination with the Voodoo 4.  
-* Only one of the two GPUs is active on the driver, so the second GPU does nothing basically
+* Only one of the two GPUs is active on the driver, so the second GPU does nothing other than generate heat
+
+**Radeon 9200 series**
+* Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
+* **NO Warp3D Support**
+* The Radeon uses 128MB or 256MB of address space which only allows 128MB of PPC Memory.  
+* Does not use much power
+* DVI Support
+* Can drive the highest bit depth and resolution modes
+
