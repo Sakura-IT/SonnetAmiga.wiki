@@ -15,7 +15,7 @@ The Sonnetlib in combination with any MPC107 PCI Bridge requires PCIDMA space on
 
 Voodoo 3 PCI 2000/3000
 
-**Particular considerations for Video card choices**
+### Particular considerations for Video card choices
 
 **Voodoo 3 2000/3000 SDRAM/SGRAM**
 * Supports LE and BE modes
