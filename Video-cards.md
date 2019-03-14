@@ -11,10 +11,12 @@ The Sonnetlib in combination with any MPC107 PCI Bridge requires PCIDMA space on
 * Apocalypse
 * Ragnarok
 
-#Which is the best Video card for the Sonnetlib?#
+**Which is the best Video card for the Sonnetlib?**
+
 Voodoo 3 PCI 2000/3000
 
-#Particular considerations for Video card choices#
+*Particular considerations for Video card choices**
+
 **Voodoo 3 2000/3000 SDRAM/SGRAM**
 * Supports LE and BE modes
 * Uses the least amount of address space for a Warp3D supported card
