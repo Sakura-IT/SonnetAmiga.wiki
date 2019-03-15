@@ -1,4 +1,4 @@
-# Compatible and recommended video cards for the Sonnetlib
+## Compatible and recommended video cards for the Sonnetlib
 ## **This page is a work in progress and has not been fully fact checked yet**
 The Sonnetlib in combination with any MPC107 PCI Bridge requires PCIDMA space on a Mediator Video card.  
 **Cards which require PCIDMA space**
