@@ -30,10 +30,10 @@ Voodoo 3 PCI 2000/3000
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * Warp3D Support
 * The Voodoo 4 uses 128MB of address space which only allows 128MB of PPC Memory.  The one exception is the Apocalypse which can use up to 192MB PPC memory in combination with the Voodoo 4.  
-* Might be able to be upgraded to 64MB of VRAM.  As the extra space is already allocated this might not change anything.  (this needs verification)
 * The clock speed is equivalent to a Voodoo 3-3000
 * 5V Native card, will work on 5V or 3.3V enabled slots
 * 32MB of Video RAM is standard
+* Some users in the PC realm have upgraded their Voodoo 4 to 64MB of Video RAM.  As the extra space is already allocated this might not change anything.  (this needs verification)
 
 **Voodoo 5-5500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
