@@ -53,8 +53,8 @@ Voodoo 3 PCI 2000/3000
 * 5V/3.3V concerns:  Some Radeon 9200 cards operate on 5V-only Mediators.  Some Radeon 9200 cards are 3.3V-only and will either require a "Black" Mediator edition with support for 3.3V PCI cards or require modification.
 * Either 64, 128 or 256MB of Video RAM is available depending on card
 
-**Permedia**
+**Permedia (Not tested)**
 * 8MB Max VRAM
 
-**S3 Virge/Trio**
+**S3 Virge/Trio (Not tested)**
 * 4MB Max VRAM
