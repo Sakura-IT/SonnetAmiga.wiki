@@ -24,7 +24,7 @@ Voodoo 3 PCI 2000/3000
 * The Voodoo 3-2000 runs at 143MHz and the Voodoo 3-3000 runs at 167MHz.  The Voodoo 3-2000 can be overclocked to 3000 speed, but extra caution will need to be exercised as the Voodoo 3 2000 has a smaller heatsink.
 * SGRAM version of Voodoo 3-2000 usually can overclock to 3000 speed without any risk as long as the GPU heatsink is sized appropriately
 * 5V Native card, will work on 5V or 3.3V enabled slots
-* 16MB of Video RAM is standard though I have heard or imagined 8MB versions exist.
+* 16MB of Video RAM is standard
 
 **Voodoo 4-4500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
