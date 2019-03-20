@@ -75,7 +75,7 @@ MemSpace1: $44100000 - $44100fff
 If you can't see an entry in the list for the MPC107 PCI Bridge etc then your set up is not right.  Check all the steps above until you can see this output from `pciinfo`.
 
 You can obtain latest development build of SonnetAmiga from:
-https://sonnet.uguu.waw.pl/jenkins/job/sonnetamiga/
+https://jenkins.sakura-it.pl/job/sonnetamiga/
 
 Next copy the following files from the Sonnet lha archive:  
 
