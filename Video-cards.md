@@ -29,6 +29,7 @@ Voodoo 3 PCI 2000/3000
 **Voodoo 4-4500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * Warp3D Support
+* Supports 15-bit PC
 * The Voodoo 4 uses 128MB of address space which only allows 128MB of PPC Memory.  The one exception is the Apocalypse which can use up to 192MB PPC memory in combination with the Voodoo 4.  
 * The clock speed is equivalent to a Voodoo 3-3000
 * 5V Native card, will work on 5V or 3.3V enabled slots
@@ -46,6 +47,7 @@ Voodoo 3 PCI 2000/3000
 **Radeon 9200 series**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * **NO Warp3D Support**
+* Supports 15-bit PC mode
 * The Radeon uses 128MB or 256MB of address space which only allows 128MB of PPC Memory.  
 * Does not use much power
 * DVI Support
@@ -55,3 +57,11 @@ Voodoo 3 PCI 2000/3000
 
 **S3 Virge/Trio (Not tested)**
 * 4MB Max VRAM
+
+**Zorro RTG Cards (Not tested since 2017)**
+* No PCI direct access to PCI-PPC memory, so GFX data will have to traverse the 68k bus which is much slower than a PCI card
+* Does not satisfy the requirement of PCI DMA GFX memory for the cards which require it such as Sonnet and Rapture
+
+**Cybervision PPC/Blizzardvision PPC (Not Tested)**
+* *Unknown whether this works*
+* No PCI direct access to PCI-PPC memory, so GFX data will have to traverse the 68k bus which is much slower than a PCI card.  
