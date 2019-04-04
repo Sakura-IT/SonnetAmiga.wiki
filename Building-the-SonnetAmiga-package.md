@@ -1,10 +1,14 @@
-# Building SonnetAmiga
-
 This article contains information related to the build process.
+
+# Building with Linux container
+
+See: https://github.com/Sakura-IT/SonnetAmiga-builder
+
+# Building manually
 
 Buliding the Sonnet `powerpc.library` and associated programs requires a specially prepared development environment. 
 
-# Prerequisites
+## Prerequisites
 
 * vasm - current source as of 2018-04-30 or newer.
 * vlink - current source as of 2016-02-05 or newer.
@@ -23,12 +27,14 @@ Note that latest stable version of vasm and vlink do not have the necessary feat
 
 Building the project on AmigaOS does not require GeekGadgets installed, but finding a working version of GNU Make that does not depend on ixemul.library might be difficult.
 
-# Fixing the NDK
+## Fixing the NDK
 
-Apply the following patch to the AmigaOS 3.9 NDK:
-http://sonnet.uguu.waw.pl/patch-ndk-1.diff
+Some headers in the NDK need to be fixed, but the necessary patch is temporarily unavailable.
 
-# Building
+~~Apply the following patch to the AmigaOS 3.9 NDK:
+http://sonnet.uguu.waw.pl/patch-ndk-1.diff~~
+
+## Building
 
 Building is supported on both AmigaOS and UNIX-likes, just export HOST variable
 when running make, i.e.:
@@ -48,7 +54,7 @@ $ export INCLUDE_I
 Obviously, when building on UNIX, WarpOS includes must also be installed below
 `INCLUDE_I` path.
 
-# Packaging
+## Packaging
 
 To make a lha archive of the built binaries use "distribution" target in
 Makefile:
