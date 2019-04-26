@@ -266,7 +266,7 @@ This is an example of a working Ragnarok system.  Configuration is A4000 16MB mo
 
 
 Pci Device 1:
-   VendorID: $1033
+   VendorID: $1033<br>
    VendorName: NEC Electronics
    DeviceID: $35
    DeviceName: udp9210 Dual OHCI controllers plus Single EHCI controller
@@ -367,6 +367,7 @@ Pci Device 8:
    SubsystemVendorID: $10ec
    SubsystemID: $8029
    IOSpace0: $40c06300 - $40c0631f
+
 
 MMU-Configuration
 
