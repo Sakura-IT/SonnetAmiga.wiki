@@ -112,16 +112,27 @@ BOARDS:
 ## PCIInfo Result
 
 Pci Device 1:  
+
    VendorID: $1033  
+
    VendorName: NEC Electronics  
+
    DeviceID: $35  
+
    DeviceName: udp9210 Dual OHCI controllers plus Single EHCI controller  
+
    ClassCode: $c0310  
+
    RevisionID: $41  
+
    InterruptPin: 1  
+
    SubsystemVendorID: $1033  
+
    SubsystemID: $35  
+
    MemSpace0: $60000000 - $60000fff  
+
 
 Pci Device 2:  
    VendorID: $1033  
