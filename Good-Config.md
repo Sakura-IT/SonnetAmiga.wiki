@@ -261,7 +261,7 @@ SetCacheMode from 0x00000000 size 0x00200000 CacheInhibit NonSerial Imprecise
 SetCacheMode from 0x64D00000 size 0x00200000 CacheInhibit   
 P5Init ;Required for CSPPC, others maybe not, let install script decide
 
-##Ragnarok Section
+## Ragnarok Section
 This is an example of a working Ragnarok system.  Configuration is A4000 16MB motherboard towerized with a Mediator Mirage busboard, CSPPC w/128MB, Ragnarok 950MHz 512MB(with 384MB available), Voodoo 3-3000, FM801, RTL8029 10MB NIC, Spider.  
 
 
