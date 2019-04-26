@@ -250,3 +250,121 @@ SetCacheMode from 0x00000000 size 0x00200000 CacheInhibit NonSerial Imprecise
 SetCacheMode from 0x64D00000 size 0x00200000 CacheInhibit   
 P5Init ;Required for CSPPC, others maybe not, let install script decide
 
+#Ragnarok Section
+This is an example of a working Ragnarok system.  Configuration is A4000 16MB motherboard towerized with a Mediator Mirage busboard, CSPPC w/128MB, Ragnarok 950MHz 512MB(with 384MB available), Voodoo 3-3000, FM801, RTL8029 10MB NIC, Spider.  
+
+
+Pci Device 1:
+   VendorID: $1033
+   VendorName: NEC Electronics
+   DeviceID: $35
+   DeviceName: udp9210 Dual OHCI controllers plus Single EHCI controller
+   ClassCode: $c0310
+   RevisionID: $41
+   InterruptPin: 1
+   SubsystemVendorID: $1033
+   SubsystemID: $35
+   MemSpace0: $60000000 - $60000fff
+
+Pci Device 2:
+   VendorID: $1033
+   VendorName: NEC Electronics
+   DeviceID: $35
+   DeviceName: udp9210 Dual OHCI controllers plus Single EHCI controller
+   ClassCode: $c0310
+   RevisionID: $41
+   InterruptPin: 2
+   SubsystemVendorID: $1033
+   SubsystemID: $35
+   MemSpace0: $60100000 - $60100fff
+
+Pci Device 3:
+   VendorID: $1033
+   VendorName: NEC Electronics
+   DeviceID: $e0
+   DeviceName: uPD720100A USB 2.0 Host Controller
+   ClassCode: $c0320
+   RevisionID: $2
+   InterruptPin: 3
+   SubsystemVendorID: $ee4
+   SubsystemID: $89e
+   MemSpace0: $60200000 - $602000ff
+
+Pci Device 4:
+   VendorID: $1319
+   VendorName: Forte Media
+   DeviceID: $801
+   DeviceName: FM0801 PCI Card MediaForte made in singapore
+   ClassCode: $40100
+   RevisionID: $b2
+   InterruptPin: 2
+   SubsystemVendorID: $1319
+   SubsystemID: $1319
+   IOSpace0: $40c06000 - $40c0607f
+
+Pci Device 5:
+   VendorID: $1319
+   VendorName: Forte Media
+   DeviceID: $802
+   DeviceName: FM801-as Xwave PCI Joystick
+   ClassCode: $98000
+   RevisionID: $b2
+   InterruptPin: 0
+   SubsystemVendorID: $1319
+   SubsystemID: $1319
+   IOSpace0: $40c06100 - $40c0610f
+
+Pci Device 6:
+   VendorID: $121a
+   VendorName: 3dfx Interactive Inc
+   DeviceID: $5
+   DeviceName: Voodoo3 All Voodoo3 chips, 3000
+   ClassCode: $30000
+   RevisionID: $1
+   InterruptPin: 3
+   SubsystemVendorID: $121a
+   SubsystemID: $57
+   MemSpace0: $62000000 - $63ffffff
+   MemSpace1: $64000000 - $65ffffff
+   IOSpace2: $40c06200 - $40c062ff
+   RomSpace: $60300000 - $6030ffff
+
+Pci Device 7:
+   VendorID: $1057
+   VendorName: Motorola
+   DeviceID: $480b
+   DeviceName: Unknown
+   ClassCode: $60000
+   RevisionID: $2
+   InterruptPin: 4
+   SubsystemVendorID: $0
+   SubsystemID: $1057
+   MemSpace0: $60400000 - $60400fff
+   MemSpace1: $60500000 - $60500fff
+   MemSpace2: $70000000 - $7fffffff
+   MemSpace3: $60600000 - $6063ffff
+   MemSpace4: $68000000 - $6fffffff
+
+Pci Device 8:
+   VendorID: $10ec
+   VendorName: Realtek Semiconductor
+   DeviceID: $8029
+   DeviceName: RTL8029(as)pci ethernet nic windot XPse
+   ClassCode: $20000
+   RevisionID: $0
+   InterruptPin: 1
+   SubsystemVendorID: $10ec
+   SubsystemID: $8029
+   IOSpace0: $40c06300 - $40c0631f
+
+MMU-Configuration
+
+SetCacheMode from 0x07000000 size 0x08F80000 Copyback
+;SetCacheMode from 0x70480000 size 0x0FA7FFFF CacheInhibit
+SetCacheMode from 0x60400000 size 0x00000FFF CacheInhibit
+SetCacheMode from 0x60500000 size 0x00000FFF CacheInhibit
+SetCacheMode from 0x60600000 size 0x0003FFFF CacheInhibit
+;SetCacheMode from 0x68480000 size 0x03A7FFFF CacheInhibit
+;SetCacheMode from 0x68480000 size 0x1797FFFF CacheInhibit
+SetCacheMode from 0x00000000 size 0x00200000 CacheInhibit NonSerial Imprecise
+SetCacheMode from 0x64D00000 size 0x00200000 CacheInhibit
