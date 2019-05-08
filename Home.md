@@ -39,7 +39,7 @@
 
 * [[Ragnarok|Ragnarok]]
 
-* [[LittleWeenie|LittleWeenie]]
+* [[LittleWeenie|KillerNIC-K1-&-M1-Support]]
 
 * [[Modifying the KillerNIC K1 for 5V only systems|LittleWeenie5V]]
 
