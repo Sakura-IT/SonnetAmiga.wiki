@@ -39,8 +39,8 @@
 
 * [[Ragnarok|Ragnarok]]
 
-* [[LittleWeenie also known as the KillerNIC|LittleWeenie]]
+* [[KillerNIC|LittleWeenie]]
 
-* [[Modifying the LittleWeenie for 5V only systems|LittleWeenie5V]]
+* [[Modifying the KillerNIC K1 for 5V only systems|LittleWeenie5V]]
 
 ## Future
