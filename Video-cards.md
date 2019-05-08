@@ -19,28 +19,28 @@ Voodoo 3 PCI 2000/3000
 
 **Voodoo 3 2000/3000 SDRAM/SGRAM**
 * Supports LE and BE modes
-* Uses the least amount of address space for a Warp3D supported card
+* Uses the least amount of address space for a Warp3D supported card.  Up to 384 MB of PPC RAM is available.
 * Warp3D Support
 * The Voodoo 3-2000 runs at 143MHz and the Voodoo 3-3000 runs at 167MHz.  The Voodoo 3-2000 can be overclocked to 3000 speed, but extra caution will need to be exercised as the Voodoo 3 2000 has a smaller heatsink.
 * SGRAM version of Voodoo 3-2000 usually can overclock to 3000 speed without any risk as long as the GPU heatsink is sized appropriately
 * 5V Native card, will work on 5V or 3.3V enabled slots
 * 16MB of Video RAM is standard
 
+
 **Voodoo 4-4500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * Warp3D Support
 * Supports 15-bit PC
-* The Voodoo 4 uses 128MB of address space which only allows 128MB of PPC Memory.  The one exception is the Apocalypse which can use up to 192MB PPC memory in combination with the Voodoo 4.  
+* The Voodoo 4 uses 128MB of address space which allows 128MB of PPC Memory.  
 * The clock speed is equivalent to a Voodoo 3-3000
 * 5V Native card, will work on 5V or 3.3V enabled slots
 * 32MB of Video RAM is standard
 * Some users in the PC realm have upgraded their Voodoo 4 to 64MB of Video RAM.  As the extra space is already allocated this might not change anything.  (this needs verification)
-* Limits amount of RAM on supported PCI PPC cards to 128MB.   Only 128MB of PPC RAM is available.
+
 
 **Voodoo 5-5500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * Warp3D Support
-* The Voodoo 5 uses 128MB of address space which only allows 128MB of PPC Memory.  The one exception is the Apocalypse which can use up to 192MB PPC memory in combination with the Voodoo 4.  
 * Only one of the two GPUs is active on the driver, so the second GPU does nothing other than generate heat
 * 5V Native card, will work on 5V or 3.3V enabled slots
 * 64MB of Video RAM is standard, extra 64MB of Video RAM on second GPU is not supported or available.
@@ -50,7 +50,6 @@ Voodoo 3 PCI 2000/3000
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
 * **NO Warp3D Support**
 * Supports 15-bit PC mode
-* The Radeon uses 128MB or 256MB of address space which only allows 128MB of PPC Memory.  
 * Does not use much power
 * DVI Support
 * Can drive the highest bit depth and resolution modes
