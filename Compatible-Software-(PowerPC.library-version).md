@@ -88,7 +88,7 @@
 * Reminiscence port of Flashback engine
 * Mini Metal Slug
 * Exult
-* Dosbox 0.74 various levels of performance based on PPC board installed and configuration options.  Ragnarok will run as high as 6000 cycles without audio skipping depending on application.  No Dynrec as with all PPC ports.
+* Dosbox 0.74 various levels of performance based on PPC board installed and configuration options.  Ragnarok will run as high as 19000 cycles without audio skipping depending on application.
 * ScummVM WOS 1.8.1  COMI runs with some stuttering, MT-32 emulation is slow.  
 * DGen 1.31 Runs well on Sonnet/1M and faster.  Does not run well on K1.
 * PrBoom
