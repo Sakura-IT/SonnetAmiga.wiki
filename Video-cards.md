@@ -35,6 +35,7 @@ Voodoo 3 PCI 2000/3000
 * 5V Native card, will work on 5V or 3.3V enabled slots
 * 32MB of Video RAM is standard
 * Some users in the PC realm have upgraded their Voodoo 4 to 64MB of Video RAM.  As the extra space is already allocated this might not change anything.  (this needs verification)
+* Limits amount of RAM on supported PCI PPC cards to 128MB.   Only 128MB of PPC RAM is available.
 
 **Voodoo 5-5500**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
@@ -43,6 +44,7 @@ Voodoo 3 PCI 2000/3000
 * Only one of the two GPUs is active on the driver, so the second GPU does nothing other than generate heat
 * 5V Native card, will work on 5V or 3.3V enabled slots
 * 64MB of Video RAM is standard, extra 64MB of Video RAM on second GPU is not supported or available.
+* Limits amount of RAM on supported PCI PPC cards to 128MB.   Only 128MB of PPC RAM is available.
 
 **Radeon 9200 series**
 * Supports only LE modes.  Applications which require BE support will have the wrong colors such as Amigenerator.
@@ -54,6 +56,7 @@ Voodoo 3 PCI 2000/3000
 * Can drive the highest bit depth and resolution modes
 * 5V/3.3V concerns:  Some Radeon 9200 cards operate on 5V-only Mediators.  Some Radeon 9200 cards are 3.3V-only and will either require a "Black" Mediator edition with support for 3.3V PCI cards or require modification.
 * Either 64, 128 or 256MB of Video RAM is available depending on card
+* Limits amount of RAM on supported PCI PPC cards to 128MB on MPC107 cards such as Sonnet and Rapture.  Harrier based cards such as Apocalypse and Rapture can support up to 256MB of PPC RAM.
 
 **S3 Virge/Trio (Not tested)**
 * 4MB Max VRAM
