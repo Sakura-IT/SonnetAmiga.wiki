@@ -9,7 +9,7 @@ It also has a serial port, apparently.
 
 From initial testing it seems to consume somewhere between 5-10W more power than a Sonnet.
 
-Altivec is in theory supported by the library, actual functionality is yet to be determined.
+Altivec is supported by the library.
 
 ## Apocalypse
 Another off the shelf PMC the PrPMC-800 that has these specifications as tested: 
@@ -26,3 +26,4 @@ Various configurations exist for the Apocalypse including:
 *  32MB-64MB of Flash Storage  (Unsupported and disabled)
 
 Unless otherwise noted only the tested configuration is known to work.  
+Altivec is supported by the library.
