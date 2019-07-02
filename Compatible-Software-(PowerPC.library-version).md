@@ -94,7 +94,7 @@
 * PrBoom
 
 ## Partly working
-* WarpDT WarpJPEG WarpPNG Sonnet needs to be initialized within the startup-sequence for this. Works slow
+* WarpDT WarpJPEG WarpPNG Sonnet needs to be initialized within the startup-sequence for this. Works slow. UPDATE: library now contains an experimental work-around for picture.datatype 45.17
 * lha_wos 2.14 (2.15 is NOT on Aminet) packing uses too many context switches (to _LVOStricmp) to be fast. UPDATE: library now contains an experimental work-around.
 * StormMesa CPU driver works (NOHW=1). 3D driver works with the demos when Warp3D/ForceVersion = 3 (In ENVARC:)
 * Menobox HW Rendering sometimes causes diagonal lines or black window (StormMesa)
