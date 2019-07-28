@@ -33,6 +33,7 @@
 * WhichAmiga
 * WarpAMP
 * AmigaAMP external WOS MP3 decoder (version 2.25 works fine with SoundBlaster 16 bit stereo++ output and Subspace PPC plugin)
+* AmigaAMP V3 in combination with mpega.library. Also works, but slower, with external WOS MP3 decoder.
 * DNetc
 * chunkyppc.library
 * Earth2140 Demo
