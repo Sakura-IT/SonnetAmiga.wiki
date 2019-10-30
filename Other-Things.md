@@ -14,7 +14,7 @@ Altivec is supported by the library.
 ## Apocalypse
 Another off the shelf PMC the PrPMC-800 that has these specifications as tested: 
 * PowerPC G4 7410 450Mhz
-* 256 MB of SDRAM
+* 256 MB of SDRAM via 9pcs Samsung K4S560832B
 * 2MB of L2 Cache
 * Harrier PCI Bridge
 
