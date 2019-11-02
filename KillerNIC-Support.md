@@ -8,7 +8,7 @@ The Killer NIC is a currently supported board.  It was originally released as a 
 * Requires 13.8 version of the pci.library
 
 Benchmarks show it to be somewhere between a 400-500MHz Sonnet in certain operations.
-CPU performance is lower than a Sonnet G3/400.  Due to different reasons such as lack of L2 Cache and 603E core performance versus G3-750 core performance. 
+CPU performance is lower than a Sonnet G3/400, due to different reasons such as lack of L2 Cache and 603E core performance versus G3-750 core performance. 
  
 In PCI bus traffic performance the Killer NIC is significantly faster.
 
