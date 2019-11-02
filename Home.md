@@ -37,6 +37,8 @@
 
 * [[Rapture|Rapture]]
 
+* [[Apocalypse|Apocalypse]]
+
 * [[Ragnarok|Ragnarok]]
 
 * [[KillerNIC K1 & M1 Support|KillerNIC-Support]]
