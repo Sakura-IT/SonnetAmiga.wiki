@@ -35,7 +35,7 @@
 
 * [[Component reference|Signal-Component-Reference]]
 
-* [[Rapture and Apocalypse|Other Things]]
+* [[Rapture|Rapture]]
 
 * [[Ragnarok|Ragnarok]]
 
