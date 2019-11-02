@@ -1,7 +1,7 @@
 ## Apocalypse
 Another off the shelf PMC the PrPMC-800 that has these specifications as tested: 
 * PowerPC G4 7410 450Mhz
-* 256 MB of SDRAM via 9pcs Samsung K4S560832B
+* 256 MB of SDRAM via 9pcs Samsung K4S560832B  or 128 MB of SDRAM via 
 * 2MB of L2 Cache
 * Harrier PCI Bridge
 
@@ -20,3 +20,4 @@ In an A4000 with the Mediator A4000Di, the Apocalypse has been unstable unless t
 * The Apocalypse cannot be in the last or top slot
 * There must be a card in the last or top slot, SB128 and 100MB NIC seem to work fine for this function.
 * It may require a long warm up time before the system is stable.  Boot the machine, wait 10 minutes and reboot.  
+In an A3000 as tested all PCI slots were occupied.
