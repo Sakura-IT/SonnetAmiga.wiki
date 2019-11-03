@@ -2,7 +2,7 @@
 
 ## Working
 
-* ScummVM 2.1 by Hedeon More demanding games like COMI run much better by compressing to OGG format.  (add suggested bitrate/mixing rate?)
+* ScummVM 2.1 by Hedeon More demanding games like COMI run much better by compressing to OGG format
 * Return to Castle Wolfenstein by the Great Cowcat
 * Smokin' Guns 1.0 (Q3 Total converision)
 * OpenArena
@@ -73,7 +73,7 @@
 * BogoMips (see git for source). 1016.96 yeah! :-P
 * E-UAE (or UAEWOS 0.8.12). Tested with Workbench 3.9/RTG, AIBB, Test Drive, James Pond.
 * FFMPEG
-* GLMatrix (edit executable for widescreen modes)
+* GLMatrix
 * SopoBlock
 * SID4Amiga
 * ProstationAudio seems to work, I think PPC is only used for importing MP3s
@@ -90,7 +90,7 @@
 * Mini Metal Slug
 * Exult
 * Dosbox 0.74 various levels of performance based on PPC board installed and configuration options.  Ragnarok will run as high as 19000 cycles without audio skipping depending on application.
-* ScummVM WOS 1.8.1  COMI runs with some stuttering, MT-32 emulation is slow.  
+* ScummVM WOS 1.8.1  More demanding games like COMI run much better by compressing to OGG format. MT-32 emulation is stuttery on anything less than Ragnarok.   
 * DGen 1.31 Runs well on Sonnet/1M and faster.  Does not run well on K1.
 * PrBoom
 
