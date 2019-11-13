@@ -5,6 +5,7 @@
 * [[First Time Installation Guide|Sonnet-first-time-installation-guide]] 
 * [[SonnetAmiga and MMU library|SonnetAmiga-and-MMU-library]]
 * [[Example of Known Working Settings and Libraries|Good-Config]]
+* [[Another Example of Known Working Settings and Libraries|Good-Config-Apoc]]
 * [[Installing a Rapture card|Installing-a-Rapture-card]]
 * [[Bug Reports|Bug-Reports]]
 * [[Video Cards|Video-cards]]
