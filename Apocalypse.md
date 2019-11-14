@@ -22,3 +22,6 @@ In an A4000 with the Mediator A4000Di, the Apocalypse has been unstable unless t
 * It may require a long warm up time before the system is stable.  Boot the machine, wait 10 minutes and reboot.  
 
 In an A3000 as tested all PCI slots were occupied.
+
+Sysspeed Result with CAS2 Memory Setting:
+![](https://i.imgur.com/X9LmF9V.png)
