@@ -2,7 +2,7 @@
 Another off the shelf PMC the PrPMC-800 that has these specifications as tested: 
 * PowerPC G4 7410 450Mhz or G3 750 450MHz
 * 256 MB of SDRAM via 9pcs Samsung K4S560832B  or 128 MB of SDRAM via 9pcs Micron 48LC16M8A2-75
-* 128MB SDRAM version has been successfully upgraded to 256MB by replacing the RAM with 9pcs MT48LC32M8A2P-6A (166MHz), at least -75 (133MHz) is recommended.  
+* 128MB SDRAM version has been successfully upgraded to 256MB by replacing the RAM with 9pcs MT48LC32M8A2P-6A (166MHz), at least -75 (133MHz) is recommended.  Setenv envarc:sonnet/Harrier256MB=1 to set the extra RAM.
 * 2MB of L2 Cache currently with build 431 of the library, only 1MB is used.
 * Harrier PCI Bridge
 
