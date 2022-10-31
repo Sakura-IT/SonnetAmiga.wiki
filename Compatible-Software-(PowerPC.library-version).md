@@ -1,7 +1,11 @@
 # List of compatible software
 
 ## Working
-
+* MilkyTracker WOS port by Grelbfarlk
+* nblood_wos port of Blood game (Aminet)
+* DevilutionX WOS port of Diablo game version for WarpOS by Cowcat
+* Star Wars Jedi Knight II: Jedi Outcast
+* MasterOfOrion_WOS (Aminet)
 * ScummVM 2.1 by Hedeon More demanding games like COMI run much better by compressing to OGG format
 * Return to Castle Wolfenstein by the Great Cowcat
 * Smokin' Guns 1.0 (Q3 Total converision)
