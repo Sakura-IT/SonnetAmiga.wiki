@@ -1,7 +1,7 @@
 # List of compatible software
 
 ## Working
-* MilkyTracker WOS port by Grelbfarlk
+* MilkyTracker WOS
 * nblood_wos port of Blood game (Aminet)
 * DevilutionX WOS port of Diablo game version for WarpOS by Cowcat
 * Star Wars Jedi Knight II: Jedi Outcast
